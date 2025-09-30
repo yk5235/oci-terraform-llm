@@ -123,3 +123,17 @@ variable "block_volume_size_in_gbs" {
   description = "The size (in GB) of the block volume to attach to each instance."
   default     = 50
 }
+
+# LLM Configuration Variables
+variable "hf_token" {
+  type        = string
+  description = "The Hugging Face token required to download gated models. Can be an empty string for public models."
+  default     = ""
+  sensitive   = true
+}
+
+variable "model_id" {
+  type        = string
+  description = "The Hugging Face model ID to download (e.g., 'meta-llama/Llama-3.2-3B-Instruct')."
+  default     = "meta-llama/Llama-3.2-3B-Instruct"
+}

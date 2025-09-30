@@ -3,7 +3,6 @@
 # --- Instance Configuration (The Blueprint) ---
 # This resource defines the template for each compute instance in the pool.
 resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
-  provider       = oci.homeregion
   compartment_id = oci_identity_compartment.YKDemoCompartment.id
   display_name   = "YKDemoInstanceConfig"
 
@@ -30,8 +29,9 @@ resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
         image_id    = data.oci_core_images.LatestImage.images[0].id
       }
 
+      # Instead of user_data, we authorize an SSH key to allow the remote-exec provisioner to connect.
       metadata = {
-        user_data = base64encode(file("${path.module}/setup_volume.sh"))
+        ssh_authorized_keys = tls_private_key.public_private_key_pair.public_key_openssh
       }
     }
 
@@ -42,13 +42,13 @@ resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
       create_details {
         availability_domain = data.oci_identity_availability_domains.ADs.availability_domains[0].name
         compartment_id      = oci_identity_compartment.YKDemoCompartment.id
-        display_name        = "data-volume"
+        display_name        = "llm-data-volume"
         size_in_gbs         = var.block_volume_size_in_gbs
       }
 
       attach_details {
         type         = "paravirtualized"
-        display_name = "data-volume-attachment"
+        display_name = "llm-data-volume-attachment"
       }
     }
   }
@@ -57,7 +57,6 @@ resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
 # --- Instance Pool (The Factory) ---
 # This resource takes the blueprint and creates a specified number of instances.
 resource "oci_core_instance_pool" "YKDemoInstancePool" {
-  provider                  = oci.homeregion
   compartment_id            = oci_identity_compartment.YKDemoCompartment.id
   instance_configuration_id = oci_core_instance_configuration.YKDemoInstanceConfig.id
   display_name              = "YKDemoInstancePool"

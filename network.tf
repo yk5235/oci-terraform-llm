@@ -66,6 +66,19 @@ resource "oci_core_security_list" "YKDemoPublicSL" {
   vcn_id         = oci_core_virtual_network.YKDemoVCN.id
   display_name   = "YKDemoPublicSL"
 
+  # This new rule allows SSH access to the Bastion Host.
+  ingress_security_rules {
+    protocol    = "6" # TCP
+    source      = "0.0.0.0/0" # WARNING: For production, this should be locked down to your specific IP.
+    description = "Allow inbound SSH traffic to the Bastion Host."
+    tcp_options {
+      destination_port_range {
+        min = 22
+        max = 22
+      }
+    }
+  }
+
   # Ingress rules
   ingress_security_rules {
     protocol    = "6" # TCP
