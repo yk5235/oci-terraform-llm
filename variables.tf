@@ -1,0 +1,125 @@
+# Provider Variables
+variable "tenancy_ocid" {
+  type        = string
+  description = "The OCID of the tenancy."
+}
+
+variable "user_ocid" {
+  type        = string
+  description = "The OCID of the user."
+}
+
+variable "fingerprint" {
+  type        = string
+  description = "The fingerprint for the API key."
+}
+
+variable "private_key_path" {
+  type        = string
+  description = "The path to the private key file."
+}
+
+variable "region" {
+  type        = string
+  description = "The OCI region to create resources in."
+}
+
+# Compartment Variables
+variable "compartment_ocid" {
+  type        = string
+  description = "The OCID of the compartment to create the new compartment within."
+}
+
+# Networking Variables
+variable "vcn_cidr" {
+  type        = string
+  description = "The CIDR block for the VCN."
+  default     = "10.0.0.0/16"
+  validation {
+    condition     = can(cidrnetmask(var.vcn_cidr))
+    error_message = "The vcn_cidr value must be a valid CIDR block."
+  }
+}
+
+variable "public_subnet_cidr" {
+  type        = string
+  description = "The CIDR block for the public subnet."
+  default     = "10.0.1.0/24"
+  validation {
+    condition     = can(cidrnetmask(var.public_subnet_cidr))
+    error_message = "The public_subnet_cidr value must be a valid CIDR block."
+  }
+}
+
+variable "private_subnet_cidr" {
+  type        = string
+  description = "The CIDR block for the private subnet."
+  default     = "10.0.2.0/24"
+  validation {
+    condition     = can(cidrnetmask(var.private_subnet_cidr))
+    error_message = "The private_subnet_cidr value must be a valid CIDR block."
+  }
+}
+
+# Compute Variables
+variable "shape" {
+  default     = "VM.Standard.E4.Flex"
+  description = "Shape for the compute instance."
+  validation {
+    condition     = contains(["VM.Standard.E3.Flex", "VM.Standard.E4.Flex", "VM.Standard.A1.Flex", "VM.Optimized3.Flex"], var.shape)
+    error_message = "Shape must be one of the supported shapes: VM.Standard.E3.Flex, VM.Standard.E4.Flex, VM.Standard.A1.Flex, or VM.Optimized3.Flex."
+  }
+}
+
+variable "flex_shape_ocpus" {
+  description = "The number of OCPUs for flexible compute shapes."
+  default     = 1
+}
+
+variable "flex_shape_memory" {
+  description = "The amount of memory (in GB) for flexible compute shapes."
+  default     = 16
+}
+
+variable "instance_pool_size" {
+  type        = number
+  description = "The number of instances to create in the instance pool."
+  default     = 2
+}
+
+# Operating System Variables
+variable "instance_os" {
+  description = "The operating system for the compute instance."
+  default     = "Oracle Linux"
+}
+
+variable "linux_os_version" {
+  description = "The version of the operating system for the compute instance."
+  default     = "8"
+}
+
+# Load Balancer Variables
+variable "load_balancer_shape" {
+  type        = string
+  description = "The shape of the load balancer (e.g., 'flexible', '100Mbps')."
+  default     = "flexible"
+}
+
+variable "load_balancer_min_bandwidth" {
+  type        = number
+  description = "The minimum bandwidth in Mbps for a flexible load balancer."
+  default     = 10
+}
+
+variable "load_balancer_max_bandwidth" {
+  type        = number
+  description = "The maximum bandwidth in Mbps for a flexible load balancer."
+  default     = 100
+}
+
+# Block Volume Variables
+variable "block_volume_size_in_gbs" {
+  type        = number
+  description = "The size (in GB) of the block volume to attach to each instance."
+  default     = 50
+}
