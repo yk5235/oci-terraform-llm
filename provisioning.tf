@@ -1,57 +1,71 @@
-# This file contains the logic to connect to the instances in the pool
-# after they are created and run the setup script on them.
+# This file contains the logic to connect to each private instance
+# through the bastion host and run the startup script.
 
-# First, we need to get the details of the instances that were created by the pool.
-# The data source queries OCI for all instances that are part of our instance pool.
-data "oci_core_instance_pool_instances" "pool_instances" {
-  provider         = oci.homeregion
-  compartment_id   = oci_identity_compartment.YKDemoCompartment.id
-  instance_pool_id = oci_core_instance_pool.YKDemoInstancePool.id
+# Introduce a delay after the instance pool is created to allow instances to be fully provisioned.
+resource "time_sleep" "wait_for_instances" {
+  create_duration = "2m" # Wait for 2 minutes
 
-  # This explicit dependency ensures that this data source only runs *after*
-  # the instance pool has finished creating all its instances.
+  # This ensures the sleep only happens after the pool resource is "stable".
   depends_on = [oci_core_instance_pool.YKDemoInstancePool]
 }
 
-# The null_resource is a powerful tool for running provisioners.
-# We use a `for_each` loop to create one of these resources for each instance
-# found by the data source, allowing us to provision them in parallel.
+# Step 1: Get the list of instance OCIDs from the pool.
+# This data source will only run AFTER the time_sleep is complete.
+data "oci_core_instance_pool_instances" "pool_instances" {
+  provider         = oci.homeregion
+  compartment_id   = var.compartment_ocid
+  instance_pool_id = oci_core_instance_pool.YKDemoInstancePool.id
+
+  # This explicit dependency is key to solving the for_each error.
+  depends_on = [time_sleep.wait_for_instances]
+}
+
+# Step 2: Look up the full details for each instance using its OCID.
+# The for_each creates a map of instances, keyed by their OCID.
+data "oci_core_instance" "pool_instance_details" {
+  for_each = toset(data.oci_core_instance_pool_instances.pool_instances.instances.*.id)
+
+  instance_id = each.key
+}
+
+# This resource uses a for_each loop to run a provisioner on each instance in the pool.
 resource "null_resource" "instance_provisioner" {
-  # Create one provisioner resource for each instance in the pool.
-  for_each = { for inst in data.oci_core_instance_pool_instances.pool_instances.instances : inst.id => inst }
+  # This for_each now iterates over the map of detailed instance data we just created.
+  for_each = data.oci_core_instance.pool_instance_details
+
+  # This trigger block ensures that if the private key or bastion IP changes, the provisioner re-runs.
+  triggers = {
+    private_key_pem = tls_private_key.public_private_key_pair.private_key_pem
+    bastion_ip      = oci_core_instance.bastion_host.public_ip
+    instance_id     = each.key # Trigger if the instance ID changes
+  }
 
   # The connection block tells Terraform how to SSH into the instance.
-  # It connects to the instance's private IP by tunneling through the bastion host.
+  # It tunnels through the bastion host.
   connection {
     type        = "ssh"
     user        = "opc"
     private_key = tls_private_key.public_private_key_pair.private_key_pem
-    host        = each.value.private_ip # The private IP of the specific instance in the loop
+    # This now correctly references the private_ip from the detailed instance data.
+    host = each.value.private_ip
 
-    # Bastion host configuration to securely access the private instance
     bastion_host        = oci_core_instance.bastion_host.public_ip
     bastion_user        = "opc"
     bastion_private_key = tls_private_key.public_private_key_pair.private_key_pem
   }
 
-  # The file provisioner copies the startup script to the remote instance.
+  # First, copy the startup script to the remote instance.
   provisioner "file" {
     source      = "${path.module}/startup_script.sh"
     destination = "/tmp/startup_script.sh"
   }
 
-  # The remote-exec provisioner runs commands on the remote instance.
+  # Then, make the script executable and run it, passing in the required variables.
   provisioner "remote-exec" {
     inline = [
       "chmod +x /tmp/startup_script.sh",
-      # Execute the script, passing the Hugging Face token and model ID as arguments.
       "sudo /tmp/startup_script.sh '${var.hf_token}' '${var.model_id}'"
     ]
-  }
-
-  # This trigger ensures the provisioner re-runs if the script content changes.
-  triggers = {
-    script_hash = filemd5("${path.module}/startup_script.sh")
   }
 }
 

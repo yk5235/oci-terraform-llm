@@ -11,6 +11,11 @@ terraform {
       source  = "hashicorp/tls"
       version = ">= 4.0.0"
     }
+
+    # The Time provider is needed for the time_sleep resource.
+    time = {
+      source  = "hashicorp/time"
+      version = ">= 0.9.1"
+    }
   }
 }
-

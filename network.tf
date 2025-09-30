@@ -72,10 +72,8 @@ resource "oci_core_security_list" "YKDemoPublicSL" {
     source      = "0.0.0.0/0" # WARNING: For production, this should be locked down to your specific IP.
     description = "Allow inbound SSH traffic to the Bastion Host."
     tcp_options {
-      destination_port_range {
-        min = 22
-        max = 22
-      }
+      min = 22
+      max = 22
     }
   }
 
@@ -132,6 +130,18 @@ resource "oci_core_security_list" "YKDemoPrivateSL" {
     tcp_options {
       min = 8000
       max = 8000
+    }
+  }
+
+    # --- FIX ADDED HERE ---
+  # Ingress from Bastion Host for SSH provisioning
+  ingress_security_rules {
+    protocol    = "6" # TCP
+    source      = var.public_subnet_cidr
+    description = "Allow SSH from Bastion/Public Subnet."
+    tcp_options {
+       min = 22
+       max = 22
     }
   }
 

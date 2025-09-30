@@ -18,3 +18,7 @@ Exclude private key files
 
 IDE / Editor specific files
 .vscode/
+
+# Add these lines to your .gitignore file
+*.tfstate.backup
+.terraformrc
