@@ -1,24 +1,60 @@
-This file tells Git which files and directories to ignore.
-Local Terraform directories
-.terraform/
+cd /path/to/YK-Test
+
+# Create comprehensive .gitignore file
+cat > .gitignore << 'EOF'
+# Terraform files
 *.tfstate
-.tfstate.
-
-Crash log files
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
 crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
 
-Exclude all .tfvars files to prevent committing sensitive variables.
-We will make an exception for a template file if needed.
+# Sensitive files - NEVER commit these!
 *.tfvars
 *.tfvars.json
-
-Exclude private key files
 *.pem
 *.key
+*.ppk
 
-IDE / Editor specific files
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Editor files
+*.swp
+*.swo
+*~
 .vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
-# Add these lines to your .gitignore file
-*.tfstate.backup
-.terraformrc
+# Logs
+*.log
+
+# Local environment
+.env
+.env.local
+.envrc
+
+# Archive files (optional - uncomment if needed)
+# *.zip
+# *.tar.gz
+# *.tar
+EOF
+
+echo ".gitignore created with backup file exclusions!"

@@ -1,0 +1,1382 @@
+{
+  "version": 4,
+  "terraform_version": "1.9.0",
+  "serial": 1676,
+  "lineage": "0fc7f62e-ddc9-b6b5-5199-c66710c7b41a",
+  "outputs": {
+    "compartment_ocid": {
+      "value": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+      "type": "string"
+    },
+    "load_balancer_public_ip": {
+      "value": "138.2.69.10",
+      "type": "string"
+    },
+    "ssh_private_key_pem": {
+      "value": "-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAyl+DzLlpbRysupbUxYZwVOZIcqFsOju3zZNNsPJXR5YmUUEp\nkAWjUGbe8iQCazQ7FrjsvpjtAaxWEA8o0mrI+rJwJ6z1XQuvn/8fb2qz0OEEaRL0\n07/PSg73lSzXAZNCjQNUkY1vBvYm+puQV+YXMyzOAf1pqC3sCj6eay+7G9PGstBE\nl/JM8K/etyIxrCgYOAk15g/d975sTfoF/3SThOyA87Lq3A1O/mnSkk+YIeFFzpv4\nIj9tnJfmXAzs3Z5U6Ro8Ng6FtkNgF+L97dYtw1LuXcrzfCVKqmnOxECTXD2E2rms\ngzbuCVgae4A95xtu7TktrZN3Rvw7qV3yOYBs2wIDAQABAoIBABWcXpBBqoL24XEp\ngz42rY87ajgnic2sK+Qdm1nOf0iLPbtGmKAjIf4Hhj5YXxPAp6C1Db8KyKB5nVUo\nsUTLF3xCCt0JyMfvZAlTbrFwtRQUu2pXFmL4ZDP15jV9bNZjueMiHGlQr68QITh4\n3VCtpwOVgMhQnfRSNxce+b7bgYEmixoy4jbg+66rVunsxpMiKk+tVo1HN2UMIltO\ns5wuATdO+7dMMJwFwUgXjOnS+NNvPkb0BmqSCul48ifoxWBZn4RQ35RsRNOZ/jAg\nqFVWnc0+Zybu65b60cb44/58/CTWf0xogNBK9eGFIZPfmjBKIQ9eeuMurqs1m+w4\nOcY2IJUCgYEA0om34wPpr2S5lAQxqra4tLMGu3A4JnTmg/ehCe1vQkb+D43QcIDV\nZ+QeqMSsORgb8NQef4WXDgzkQkSITXcm9Y0NdAIuRbJL3MJxjDhDo+eBmN36bCSa\nNkVdKE1bIQSRu2XZDNG9YPZW0YvLTuV2Oc0c5eAf9PuWcstQi0cgG8cCgYEA9hJ0\nA/GrWrX4+jJWlVZz7TWunK0Mmqig82LpEspbl+bPg6i3699Poa5MqbBhAs6VQlDc\natrKAjE0Unh0rpODgN5QDhzyQZfYWu10NRRL2A1NTg+2+ir+OMfJ/FtjsfXVqkti\nsQoPTNwsGO0Hp8Wy1ruSJdUvZ2BK4DFkjW4zXk0CgYAml4HyhewW72KpBB/KiBXR\nYaORRh+0xObgN8r4E+K6BmNZnIghpyv3EDSigPKEwKuWeHtiqq0msSxCDWfisz2b\n8xANPL0Yn3cSbz37EvErISt7Ru05V3hBDHPoCE30/m5sKF4h4GxTUrRVUsegnaUP\nMU7jwDJ7aIaKYkRQU2hKTwKBgQC+q+HVxIeAjIzWYfcRVKITZotcwAKKPKwqq7Pq\naX67n4+gdzW8wZbUs1iYDCG/qQ+jCUEiU1JAjJv8Y3YWaBt32cuyg9970AtHucNX\n9dgnG3eRSz//bRz8JmNu9em0VccwY6WfhSoB5oEM9239JIXFOiauxhgrREQAoIVH\nyeJn6QKBgCx5oXAKF8QJinEdMa7hKa3BMcKbywZbEvgG4bjJx30+mYFqr76Zw+Bc\nChLyaUogIoQJdMxJrkpWVBbKhdfjQ9e0FPWhe6vh57WrAYqqXHsnSjtQcOJi9BXM\nppEpYtgh6idmnk+oOsE9xCJ3iy5IjWCkVtkq1X0F/zqV6AC9i2AP\n-----END RSA PRIVATE KEY-----\n",
+      "type": "string",
+      "sensitive": true
+    },
+    "ssh_public_key_openssh": {
+      "value": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDKX4PMuWltHKy6ltTFhnBU5khyoWw6O7fNk02w8ldHliZRQSmQBaNQZt7yJAJrNDsWuOy+mO0BrFYQDyjSasj6snAnrPVdC6+f/x9varPQ4QRpEvTTv89KDveVLNcBk0KNA1SRjW8G9ib6m5BX5hczLM4B/WmoLewKPp5rL7sb08ay0ESX8kzwr963IjGsKBg4CTXmD933vmxN+gX/dJOE7IDzsurcDU7+adKST5gh4UXOm/giP22cl+ZcDOzdnlTpGjw2DoW2Q2AX4v3t1i3DUu5dyvN8JUqqac7EQJNcPYTauayDNu4JWBp7gD3nG27tOS2tk3dG/DupXfI5gGzb\n",
+      "type": "string"
+    }
+  },
+  "resources": [
+    {
+      "mode": "data",
+      "type": "oci_core_images",
+      "name": "LatestImage",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+            "display_name": null,
+            "filter": null,
+            "id": "CoreImagesDataSource-377676027",
+            "images": [
+              {
+                "agent_features": [],
+                "base_image_id": "",
+                "billable_size_in_gbs": "6",
+                "compartment_id": "",
+                "create_image_allowed": true,
+                "defined_tags": {},
+                "display_name": "Oracle-Linux-8.10-2025.09.16-0",
+                "freeform_tags": {},
+                "id": "ocid1.image.oc1.ap-singapore-1.aaaaaaaa5bdiclb4vws7ugbpntw2ycqntweoiix6sk4q3fo33e2shilim62a",
+                "image_source_details": [],
+                "instance_id": "",
+                "launch_mode": "NATIVE",
+                "launch_options": [
+                  {
+                    "boot_volume_type": "PARAVIRTUALIZED",
+                    "firmware": "UEFI_64",
+                    "is_consistent_volume_naming_enabled": true,
+                    "is_pv_encryption_in_transit_enabled": true,
+                    "network_type": "PARAVIRTUALIZED",
+                    "remote_data_volume_type": "PARAVIRTUALIZED"
+                  }
+                ],
+                "listing_type": "",
+                "operating_system": "Oracle Linux",
+                "operating_system_version": "8",
+                "size_in_mbs": "47719",
+                "state": "AVAILABLE",
+                "time_created": "2025-09-24 04:10:18.139 +0000 UTC"
+              },
+              {
+                "agent_features": [],
+                "base_image_id": "",
+                "billable_size_in_gbs": "6",
+                "compartment_id": "",
+                "create_image_allowed": true,
+                "defined_tags": {},
+                "display_name": "Oracle-Linux-8.10-2025.08.31-0",
+                "freeform_tags": {},
+                "id": "ocid1.image.oc1.ap-singapore-1.aaaaaaaapnnw5oop7ljn6ldzwazfoloss4yihusmndh6h53hmd62tr2q2kxq",
+                "image_source_details": [],
+                "instance_id": "",
+                "launch_mode": "NATIVE",
+                "launch_options": [
+                  {
+                    "boot_volume_type": "PARAVIRTUALIZED",
+                    "firmware": "UEFI_64",
+                    "is_consistent_volume_naming_enabled": true,
+                    "is_pv_encryption_in_transit_enabled": true,
+                    "network_type": "PARAVIRTUALIZED",
+                    "remote_data_volume_type": "PARAVIRTUALIZED"
+                  }
+                ],
+                "listing_type": "",
+                "operating_system": "Oracle Linux",
+                "operating_system_version": "8",
+                "size_in_mbs": "47719",
+                "state": "AVAILABLE",
+                "time_created": "2025-09-03 04:03:28.736 +0000 UTC"
+              },
+              {
+                "agent_features": [],
+                "base_image_id": "",
+                "billable_size_in_gbs": "6",
+                "compartment_id": "",
+                "create_image_allowed": true,
+                "defined_tags": {},
+                "display_name": "Oracle-Linux-8.10-2025.07.31-0",
+                "freeform_tags": {},
+                "id": "ocid1.image.oc1.ap-singapore-1.aaaaaaaakbtzf3yik4cdcmybvudt6ubly5wlfbjpkxms7s2sv5npmwet3p6q",
+                "image_source_details": [],
+                "instance_id": "",
+                "launch_mode": "NATIVE",
+                "launch_options": [
+                  {
+                    "boot_volume_type": "PARAVIRTUALIZED",
+                    "firmware": "UEFI_64",
+                    "is_consistent_volume_naming_enabled": true,
+                    "is_pv_encryption_in_transit_enabled": true,
+                    "network_type": "PARAVIRTUALIZED",
+                    "remote_data_volume_type": "PARAVIRTUALIZED"
+                  }
+                ],
+                "listing_type": "",
+                "operating_system": "Oracle Linux",
+                "operating_system_version": "8",
+                "size_in_mbs": "47719",
+                "state": "AVAILABLE",
+                "time_created": "2025-08-26 03:30:41.899 +0000 UTC"
+              }
+            ],
+            "operating_system": "Oracle Linux",
+            "operating_system_version": "8",
+            "shape": "VM.Standard.E4.Flex",
+            "sort_by": "TIMECREATED",
+            "sort_order": "DESC",
+            "state": null
+          },
+          "sensitive_attributes": []
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "oci_core_services",
+      "name": "all_oci_services",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "filter": [
+              {
+                "name": "name",
+                "regex": true,
+                "values": [
+                  "All .* Services In Oracle Services Network"
+                ]
+              }
+            ],
+            "id": "CoreServicesDataSource-0",
+            "services": [
+              {
+                "cidr_block": "all-sin-services-in-oracle-services-network",
+                "description": "All SIN Services In Oracle Services Network",
+                "id": "ocid1.service.oc1.ap-singapore-1.aaaaaaaagnk23xjbfwkz2vlbnad4pvhi4l5idlqismigynvidjildotx2rwq",
+                "name": "All SIN Services In Oracle Services Network"
+              }
+            ]
+          },
+          "sensitive_attributes": []
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "oci_identity_availability_domains",
+      "name": "ADs",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "availability_domains": [
+              {
+                "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+                "id": "ocid1.availabilitydomain.oc1..aaaaaaaar5i2dxxyyprdqq5egzf6m4m5xa5ywtuknisknxccvcqw4v7ps5ea",
+                "name": "vBla:AP-SINGAPORE-1-AD-1"
+              }
+            ],
+            "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+            "filter": null,
+            "id": "IdentityAvailabilityDomainsDataSource-1753507644"
+          },
+          "sensitive_attributes": []
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "oci_identity_fault_domains",
+      "name": "FDs",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "availability_domain": "vBla:AP-SINGAPORE-1-AD-1",
+            "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+            "fault_domains": [
+              {
+                "availability_domain": "vBla:AP-SINGAPORE-1-AD-1",
+                "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+                "id": "ocid1.faultdomain.oc1..aaaaaaaaxf3swpihxh5pqwk52qzgeytpwjopvto6mq3r5zq54iamlavly5eq",
+                "name": "FAULT-DOMAIN-1"
+              },
+              {
+                "availability_domain": "vBla:AP-SINGAPORE-1-AD-1",
+                "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+                "id": "ocid1.faultdomain.oc1..aaaaaaaazsge5my2p6xl6vsl2pknvyzagomyvw75ylpyqgfzcpmk4bp4r73a",
+                "name": "FAULT-DOMAIN-2"
+              },
+              {
+                "availability_domain": "vBla:AP-SINGAPORE-1-AD-1",
+                "compartment_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq",
+                "id": "ocid1.faultdomain.oc1..aaaaaaaahtit7llo7tsqjyozqzynnmfoawpzcwt6cyuyxf26beyj7tvbpbxa",
+                "name": "FAULT-DOMAIN-3"
+              }
+            ],
+            "filter": null,
+            "id": "IdentityFaultDomainsDataSource-3133349563"
+          },
+          "sensitive_attributes": []
+        }
+      ]
+    },
+    {
+      "mode": "data",
+      "type": "oci_identity_region_subscriptions",
+      "name": "home_region_subscriptions",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "filter": [
+              {
+                "name": "is_home_region",
+                "regex": false,
+                "values": [
+                  "true"
+                ]
+              }
+            ],
+            "id": "IdentityRegionSubscriptionsDataSource-1753507644",
+            "region_subscriptions": [
+              {
+                "is_home_region": true,
+                "region_key": "SIN",
+                "region_name": "ap-singapore-1",
+                "state": "READY",
+                "tenancy_id": ""
+              }
+            ],
+            "tenancy_id": "ocid1.tenancy.oc1..aaaaaaaakyzdxua3qtmxwljrqqo6jb2h6qv375g6okv3zgsjxftvysyoz5yq"
+          },
+          "sensitive_attributes": []
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_instance_configuration",
+      "name": "YKDemoInstanceConfig",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "deferred_fields": [
+              "instanceDetails.launchDetails.availabilityDomain"
+            ],
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:37.441Z"
+            },
+            "display_name": "YKDemoInstanceConfig",
+            "freeform_tags": {},
+            "id": "ocid1.instanceconfiguration.oc1.ap-singapore-1.aaaaaaaa5qmefjt2mdfvwu5bhnejvzhwa6m4cappwgv7cy5fogkctd2pyr4a",
+            "instance_details": [
+              {
+                "block_volumes": [
+                  {
+                    "attach_details": [
+                      {
+                        "device": "",
+                        "display_name": "data-volume-attachment",
+                        "is_pv_encryption_in_transit_enabled": false,
+                        "is_read_only": false,
+                        "is_shareable": false,
+                        "type": "paravirtualized",
+                        "use_chap": false
+                      }
+                    ],
+                    "create_details": [
+                      {
+                        "autotune_policies": [],
+                        "availability_domain": "vBla:AP-SINGAPORE-1-AD-1",
+                        "backup_policy_id": "",
+                        "block_volume_replicas": [],
+                        "cluster_placement_group_id": "",
+                        "compartment_id": "ocid1.compartment.oc1..aaaaaaaapyzwqkijpew7yipg3fgsujlsjn6pa7uevjesxixpa66ezocko2uq",
+                        "defined_tags": {},
+                        "display_name": "data-volume",
+                        "freeform_tags": {},
+                        "is_auto_tune_enabled": false,
+                        "kms_key_id": "",
+                        "size_in_gbs": "50",
+                        "source_details": [],
+                        "vpus_per_gb": "",
+                        "xrc_kms_key_id": ""
+                      }
+                    ],
+                    "volume_id": ""
+                  }
+                ],
+                "instance_type": "compute",
+                "launch_details": [
+                  {
+                    "agent_config": [
+                      {
+                        "are_all_plugins_disabled": false,
+                        "is_management_disabled": false,
+                        "is_monitoring_disabled": false,
+                        "plugins_config": [
+                          {
+                            "desired_state": "ENABLED",
+                            "name": "Bastion"
+                          }
+                        ]
+                      }
+                    ],
+                    "availability_config": [],
+                    "availability_domain": "",
+                    "capacity_reservation_id": "",
+                    "cluster_placement_group_id": "",
+                    "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+                    "compute_cluster_id": "",
+                    "create_vnic_details": [
+                      {
+                        "assign_ipv6ip": false,
+                        "assign_private_dns_record": true,
+                        "assign_public_ip": false,
+                        "defined_tags": {},
+                        "display_name": "",
+                        "freeform_tags": {},
+                        "hostname_label": "",
+                        "ipv6address_ipv6subnet_cidr_pair_details": [],
+                        "nsg_ids": [],
+                        "private_ip": "",
+                        "security_attributes": {},
+                        "skip_source_dest_check": false,
+                        "subnet_id": "ocid1.subnet.oc1.ap-singapore-1.aaaaaaaa53xnbb2fhlmigpqlnu6wqxwtoyj75zaugp7n5qmft5yl7n3zcu4a"
+                      }
+                    ],
+                    "dedicated_vm_host_id": "",
+                    "defined_tags": {},
+                    "display_name": "",
+                    "extended_metadata": {},
+                    "fault_domain": "",
+                    "freeform_tags": {},
+                    "instance_options": [],
+                    "ipxe_script": "",
+                    "is_pv_encryption_in_transit_enabled": false,
+                    "launch_mode": "",
+                    "launch_options": [],
+                    "licensing_configs": [],
+                    "metadata": {
+                      "user_data": "IyEvYmluL2Jhc2ggLWV4CiMgU3RhcnR1cCBzY3JpcHQgZm9yIE9yYWNsZSBMaW51eCA4IGluc3RhbmNlCiMgVGhpcyBzY3JpcHQgaXMgcnVuIGJ5IGNsb3VkLWluaXQgb24gdGhlIGZpcnN0IGJvb3Qgb2YgdGhlIGluc3RhbmNlLgojIEl0IHByZXBhcmVzIHRoZSBzeXN0ZW0gYXMgJ3Jvb3QnIGFuZCB0aGVuIGV4ZWN1dGVzIGFwcGxpY2F0aW9uIHNldHVwIGFzIHRoZSAnb3BjJyB1c2VyLgpleGVjID4gPih0ZWUgL3Zhci9sb2cvc3RhcnR1cC1zY3JpcHQubG9nIHwgbG9nZ2VyIC10IHVzZXItZGF0YSAtcyAyPi9kZXYvY29uc29sZSkgMj4mMQoKIyBFeGl0IG9uIGFueSBlcnJvcgpzZXQgLWUKCiMgRnVuY3Rpb24gdG8gbG9nIG1lc3NhZ2VzIHdpdGggdGltZXN0YW1wcwpsb2coKSB7CiAgICBlY2hvICJbJChkYXRlICcrJVktJW0tJWQgJUg6JU06JVMnKV0gJDEiCn0KCiMgRnVuY3Rpb24gdG8gaGFuZGxlIGVycm9ycwplcnJvcl9leGl0KCkgewogICAgbG9nICJFUlJPUjogJDEiCiAgICBleGl0IDEKfQoKbG9nICI9PT0gU1RBUlRVUCBTQ1JJUFQgQkVHSU4gPT09Igpsb2cgIlJ1bm5pbmcgb246ICQoaG9zdG5hbWUpIgpsb2cgIk9yYWNsZSBMaW51eCBWZXJzaW9uOiAkKGNhdCAvZXRjL29yYWNsZS1yZWxlYXNlKSIKCiMgLS0tIFNUQUdFIDE6IFNZU1RFTSBTRVRVUCAoYXMgcm9vdCkgLS0tCgpsb2cgIi0tLSBQaGFzZSAxOiBCbG9jayBWb2x1bWUgU2V0dXAgLS0tIgpERVZJQ0U9Ii9kZXYvc2RiIgpNT1VOVF9QT0lOVD0iL2RhdGEiCk1BWF9XQUlUPTMwMCAgIyBNYXhpbXVtIHdhaXQgdGltZSBpbiBzZWNvbmRzICg1IG1pbnV0ZXMpCldBSVRfQ09VTlQ9MAoKd2hpbGUgWyAhIC1iICIkREVWSUNFIiBdOyBkbwogIGlmIFsgJFdBSVRfQ09VTlQgLWdlICRNQVhfV0FJVCBdOyB0aGVuCiAgICBlcnJvcl9leGl0ICJUaW1lb3V0IHdhaXRpbmcgZm9yIGRldmljZSAkREVWSUNFIGFmdGVyICRNQVhfV0FJVCBzZWNvbmRzIgogIGZpCiAgbG9nICJXYWl0aW5nIGZvciBkZXZpY2UgJERFVklDRS4uLiAoJFdBSVRfQ09VTlQvJE1BWF9XQUlUIHNlY29uZHMpIgogIHNsZWVwIDUKICBXQUlUX0NPVU5UPSQoKFdBSVRfQ09VTlQgKyA1KSkKZG9uZQoKbG9nICJEZXZpY2UgJERFVklDRSBmb3VuZC4gQ3JlYXRpbmcgZmlsZXN5c3RlbS4uLiIKbWtmcy54ZnMgLWYgJERFVklDRSB8fCBlcnJvcl9leGl0ICJGYWlsZWQgdG8gY3JlYXRlIFhGUyBmaWxlc3lzdGVtIG9uICRERVZJQ0UiCgpsb2cgIkNyZWF0aW5nIG1vdW50IHBvaW50IGFuZCBtb3VudGluZyB2b2x1bWUuLi4iCm1rZGlyIC1wICRNT1VOVF9QT0lOVCB8fCBlcnJvcl9leGl0ICJGYWlsZWQgdG8gY3JlYXRlIG1vdW50IHBvaW50ICRNT1VOVF9QT0lOVCIKbW91bnQgJERFVklDRSAkTU9VTlRfUE9JTlQgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIG1vdW50ICRERVZJQ0UgdG8gJE1PVU5UX1BPSU5UIgoKbG9nICJBZGRpbmcgZW50cnkgdG8gL2V0Yy9mc3RhYiBmb3IgcGVyc2lzdGVudCBtb3VudGluZy4uLiIKZWNobyAiJERFVklDRSAkTU9VTlRfUE9JTlQgeGZzIGRlZmF1bHRzLG5vZmFpbCAwIDIiIHwgdGVlIC1hIC9ldGMvZnN0YWIKCmxvZyAiU2V0dGluZyBvd25lcnNoaXAgdG8gb3BjOm9wYy4uLiIKY2hvd24gLVIgb3BjOm9wYyAkTU9VTlRfUE9JTlQgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIGNoYW5nZSBvd25lcnNoaXAgb2YgJE1PVU5UX1BPSU5UIgoKbG9nICJCbG9jayB2b2x1bWUgc2V0dXAgY29tcGxldGUuIFZlcmlmeWluZyBtb3VudC4uLiIKZGYgLWggJE1PVU5UX1BPSU5UIHx8IGVycm9yX2V4aXQgIk1vdW50IHZlcmlmaWNhdGlvbiBmYWlsZWQiCgpsb2cgIi0tLSBQaGFzZSAyOiBGaXJld2FsbCBDb25maWd1cmF0aW9uIC0tLSIKbG9nICJJbnN0YWxsaW5nIGlwdGFibGVzLXNlcnZpY2VzLi4uIgp5dW0gaW5zdGFsbCAteSBpcHRhYmxlcy1zZXJ2aWNlcyB8fCBlcnJvcl9leGl0ICJGYWlsZWQgdG8gaW5zdGFsbCBpcHRhYmxlcy1zZXJ2aWNlcyIKCmxvZyAiT3BlbmluZyBwb3J0IDgwMDAgZm9yIGFwcGxpY2F0aW9uIHRyYWZmaWMuLi4iCmlwdGFibGVzIC1JIElOUFVUIDEgLXAgdGNwIC0tZHBvcnQgODAwMCAtaiBBQ0NFUFQgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIGFkZCBpcHRhYmxlcyBydWxlIgovc2Jpbi9zZXJ2aWNlIGlwdGFibGVzIHNhdmUgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIHNhdmUgaXB0YWJsZXMgcnVsZXMiCgpsb2cgIkZpcmV3YWxsIGNvbmZpZ3VyYXRpb24gY29tcGxldGUuIgoKbG9nICItLS0gUGhhc2UgMzogU3lzdGVtIERlcGVuZGVuY3kgSW5zdGFsbGF0aW9uIC0tLSIKbG9nICJVcGRhdGluZyBzeXN0ZW0gcGFja2FnZXMgKHRoaXMgbWF5IHRha2Ugc2V2ZXJhbCBtaW51dGVzKS4uLiIKeXVtIHVwZGF0ZSAteSB8fCBsb2cgIldBUk5JTkc6IHl1bSB1cGRhdGUgY29tcGxldGVkIHdpdGggd2FybmluZ3MiCgpsb2cgIkluc3RhbGxpbmcgcmVxdWlyZWQgcGFja2FnZXM6IHB5dGhvbjMuMTEsIGdpdCwgZ2NjLXRvb2xzZXQtMTIuLi4iCnl1bSBpbnN0YWxsIC15IHB5dGhvbjMuMTEgcHl0aG9uMy4xMS1waXAgZ2l0IGdjYy10b29sc2V0LTEyIGN1cmwgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIGluc3RhbGwgcmVxdWlyZWQgcGFja2FnZXMiCgpsb2cgIlZlcmlmeWluZyBQeXRob24gaW5zdGFsbGF0aW9uLi4uIgpweXRob24zLjExIC0tdmVyc2lvbiB8fCBlcnJvcl9leGl0ICJQeXRob24gMy4xMSBpbnN0YWxsYXRpb24gdmVyaWZpY2F0aW9uIGZhaWxlZCIKCiMgLS0tIFNUQUdFIDI6IEFQUExJQ0FUSU9OIFNFVFVQIChhcyBvcGMpIC0tLQoKbG9nICItLS0gUGhhc2UgNDogQXBwbGljYXRpb24gU2V0dXAgKGFzICdvcGMnIHVzZXIpIC0tLSIKCiMgRGVmaW5lIGNvbXBpbGVyIHBhdGhzIGFuZCBhcmd1bWVudHMKQ0NfUEFUSD0vb3B0L3JoL2djYy10b29sc2V0LTEyL3Jvb3QvdXNyL2Jpbi9nY2MKQ1hYX1BBVEg9L29wdC9yaC9nY2MtdG9vbHNldC0xMi9yb290L3Vzci9iaW4vZysrCkNNQUtFX0FSR1M9Ii1EQ01BS0VfU0hBUkVEX0xJTktFUl9GTEFHUz0tbHN0ZGMrK2ZzIgpPUENfUEFUSF9QUkVGSVg9Ii9ob21lL29wYy8ubG9jYWwvYmluIgoKbG9nICJWZXJpZnlpbmcgY29tcGlsZXIgaW5zdGFsbGF0aW9uLi4uIgppZiBbICEgLWYgIiRDQ19QQVRIIiBdOyB0aGVuCiAgICBlcnJvcl9leGl0ICJHQ0MgY29tcGlsZXIgbm90IGZvdW5kIGF0ICRDQ19QQVRIIgpmaQoKbG9nICJVcGdyYWRpbmcgcGlwIGZvciB0aGUgJ29wYycgdXNlci4uLiIKc3VkbyAtdSBvcGMgcHl0aG9uMy4xMSAtbSBwaXAgaW5zdGFsbCAtLXVwZ3JhZGUgcGlwIC0tdXNlciB8fCBlcnJvcl9leGl0ICJGYWlsZWQgdG8gdXBncmFkZSBwaXAiCgpsb2cgIkluc3RhbGxpbmcgaHVnZ2luZ2ZhY2UtaHViIChpbmNsdWRlcyBDTEkpLi4uIgpzdWRvIC11IG9wYyBweXRob24zLjExIC1tIHBpcCBpbnN0YWxsIC0tdXNlciBodWdnaW5nZmFjZS1odWIgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIGluc3RhbGwgaHVnZ2luZ2ZhY2UtaHViIgoKbG9nICJWZXJpZnlpbmcgaHVnZ2luZ2ZhY2UtY2xpIGluc3RhbGxhdGlvbi4uLiIKaWYgc3VkbyAtdSBvcGMgYmFzaCAtYyAiUEFUSD0kT1BDX1BBVEhfUFJFRklYOlwkUEFUSCBjb21tYW5kIC12IGh1Z2dpbmdmYWNlLWNsaSIgPiAvZGV2L251bGwgMj4mMTsgdGhlbgogICAgbG9nICJodWdnaW5nZmFjZS1jbGkgZm91bmQgaW4gUEFUSCIKZWxzZQogICAgZXJyb3JfZXhpdCAiaHVnZ2luZ2ZhY2UtY2xpIG5vdCBmb3VuZCBhZnRlciBpbnN0YWxsYXRpb24iCmZpCgpsb2cgIkluc3RhbGxpbmcgbGxhbWEtY3BwLXB5dGhvbiB3aXRoIHNlcnZlciBzdXBwb3J0ICh0aGlzIG1heSB0YWtlIDEwLTE1IG1pbnV0ZXMpLi4uIgpzdWRvIC11IG9wYyBlbnYgQ0M9JENDX1BBVEggQ1hYPSRDWFhfUEFUSCBDTUFLRV9BUkdTPSIkQ01BS0VfQVJHUyIgXAogICAgcHl0aG9uMy4xMSAtbSBwaXAgaW5zdGFsbCAtLXVzZXIgImxsYW1hLWNwcC1weXRob25bc2VydmVyXSIgfHwgZXJyb3JfZXhpdCAiRmFpbGVkIHRvIGluc3RhbGwgbGxhbWEtY3BwLXB5dGhvbiIKCmxvZyAiVmVyaWZ5aW5nIGxsYW1hLWNwcC1weXRob24gaW5zdGFsbGF0aW9uLi4uIgpzdWRvIC11IG9wYyBweXRob24zLjExIC1jICJpbXBvcnQgbGxhbWFfY3BwOyBwcmludChmJ2xsYW1hLWNwcC1weXRob24gdmVyc2lvbjoge2xsYW1hX2NwcC5fX3ZlcnNpb25fX30nKSIgfHwgXAogICAgZXJyb3JfZXhpdCAibGxhbWEtY3BwLXB5dGhvbiBpbnN0YWxsYXRpb24gdmVyaWZpY2F0aW9uIGZhaWxlZCIKCmxvZyAiLS0tIFBoYXNlIDU6IEh1Z2dpbmcgRmFjZSBTZXR1cCAtLS0iCmxvZyAiTG9nZ2luZyBpbiB0byBIdWdnaW5nIEZhY2UgQ0xJLi4uIgoKIyBVc2UgYmFzaCAtYyB0byBlbnN1cmUgUEFUSCBpcyBwcm9wZXJseSBzZXQgZm9yIHRoZSBvcGMgdXNlcgpzdWRvIC11IG9wYyBiYXNoIC1jICJleHBvcnQgUEFUSD0kT1BDX1BBVEhfUFJFRklYOlwkUEFUSCAmJiBodWdnaW5nZmFjZS1jbGkgbG9naW4gLS10b2tlbiAnaGZfeXFac09xSHVYZmdPUWlaYmRxVHVrekFJRmp0ZlNGcFBVRCciIHx8IFwKICAgIGVycm9yX2V4aXQgIkZhaWxlZCB0byBsb2dpbiB0byBIdWdnaW5nIEZhY2UiCgpsb2cgIkh1Z2dpbmcgRmFjZSBsb2dpbiBzdWNjZXNzZnVsLiIKCmxvZyAiLS0tIFBoYXNlIDY6IE1vZGVsIERvd25sb2FkIC0tLSIKTU9ERUxfRElSPSIvZGF0YS9tb2RlbCIKbG9nICJDcmVhdGluZyBtb2RlbCBkaXJlY3RvcnkgYXQgJE1PREVMX0RJUi4uLiIKc3VkbyAtdSBvcGMgbWtkaXIgLXAgIiRNT0RFTF9ESVIiIHx8IGVycm9yX2V4aXQgIkZhaWxlZCB0byBjcmVhdGUgbW9kZWwgZGlyZWN0b3J5IgoKbG9nICJQcmVwYXJpbmcgdG8gZG93bmxvYWQgTExNIG1vZGVsOiBtZXRhLWxsYW1hL0xsYW1hLTMuMi0zQi1JbnN0cnVjdCIKTU9ERUxfQkFTRU5BTUU9JChiYXNlbmFtZSAibWV0YS1sbGFtYS9MbGFtYS0zLjItM0ItSW5zdHJ1Y3QiKQoKIyBEZXRlcm1pbmUgdGhlIGNvcnJlY3QgcmVwb3NpdG9yeSBhbmQgZmlsZW5hbWUgYmFzZWQgb24gdGhlIG1vZGVsCiMgRm9yIG5ld2VyIG1vZGVscyBsaWtlIExsYW1hIDMuMiwgdGhleSBtaWdodCBiZSBhdmFpbGFibGUgYXMtaXMgb3IgbmVlZCBjb252ZXJzaW9uCiMgRm9yIG9sZGVyIG1vZGVscywgVGhlQmxva2UgcHJvdmlkZXMgcHJlLXF1YW50aXplZCBHR1VGIHZlcnNpb25zCgpsb2cgIkNoZWNraW5nIGlmIG1vZGVsIGlzIGEgTGxhbWEgMy4yIHZhcmlhbnQuLi4iCmlmIFtbICJtZXRhLWxsYW1hL0xsYW1hLTMuMi0zQi1JbnN0cnVjdCIgPT0gKiJMbGFtYS0zLjIiKiBdXSB8fCBbWyAibWV0YS1sbGFtYS9MbGFtYS0zLjItM0ItSW5zdHJ1Y3QiID09ICoibGxhbWEtMy4yIiogXV07IHRoZW4KICAgIGxvZyAiRGV0ZWN0ZWQgTGxhbWEgMy4yIG1vZGVsIC0gdXNpbmcgZGlyZWN0IHJlcG9zaXRvcnkiCiAgICAjIEZvciBMbGFtYSAzLjIsIHVzZSB0aGUgb3JpZ2luYWwgbW9kZWwgKG5vdCBUaGVCbG9rZSkKICAgIFJFUE9fSUQ9Im1ldGEtbGxhbWEvTGxhbWEtMy4yLTNCLUluc3RydWN0IgogICAgIyBUcnkgdG8gZmluZCBhIEdHVUYgdmVyc2lvbiBpbiB0aGUgcmVwbywgb3IgZG93bmxvYWQgc2FmZXRlbnNvcnMKICAgIGxvZyAiU2VhcmNoaW5nIGZvciBHR1VGIGZpbGVzIGluIHJlcG9zaXRvcnkuLi4iCiAgICAKICAgICMgRmlyc3QsIHRyeSB0byBsaXN0IGF2YWlsYWJsZSBmaWxlcwogICAgQVZBSUxBQkxFX0ZJTEVTPSQoc3VkbyAtdSBvcGMgYmFzaCAtYyAiZXhwb3J0IFBBVEg9JE9QQ19QQVRIX1BSRUZJWDpcJFBBVEggJiYgaHVnZ2luZ2ZhY2UtY2xpIHNjYW4tY2FjaGUiIDI+L2Rldi9udWxsIHx8IGVjaG8gIiIpCiAgICAKICAgICMgRm9yIExsYW1hIDMuMiwgbGV0J3MgdHJ5IGRvd25sb2FkaW5nIHRoZSBtb2RlbCBmaWxlcyBkaXJlY3RseQogICAgIyBXZSdsbCBuZWVkIHRvIGNvbnZlcnQgdG8gR0dVRiBmb3JtYXQgb3Vyc2VsdmVzCiAgICBsb2cgIldBUk5JTkc6IExsYW1hIDMuMiBtb2RlbHMgbWF5IG5vdCBoYXZlIHByZS1xdWFudGl6ZWQgR0dVRiBmaWxlcyIKICAgIGxvZyAiQXR0ZW1wdGluZyB0byBkb3dubG9hZCBmcm9tIGJhcnRvd3NraSdzIEdHVUYgY29udmVyc2lvbnMuLi4iCiAgICAKICAgICMgYmFydG93c2tpIG9mdGVuIGhhcyBHR1VGIGNvbnZlcnNpb25zIG9mIG5ld2VyIG1vZGVscwogICAgUkVQT19JRD0iYmFydG93c2tpLyRNT0RFTF9CQVNFTkFNRS1HR1VGIgogICAgRklMRU5BTUU9IiRNT0RFTF9CQVNFTkFNRS1RNF9LX00uZ2d1ZiIKZWxzZQogICAgbG9nICJVc2luZyBUaGVCbG9rZSdzIHByZS1xdWFudGl6ZWQgR0dVRiByZXBvc2l0b3J5IgogICAgUkVQT19JRD0iVGhlQmxva2UvJE1PREVMX0JBU0VOQU1FLUdHVUYiCiAgICBGSUxFTkFNRT0iJE1PREVMX0JBU0VOQU1FLlE0X0tfTS5nZ3VmIgpmaQoKTU9ERUxfUEFUSD0iJE1PREVMX0RJUi8kRklMRU5BTUUiCgpsb2cgIj09PSBEb3dubG9hZCBQYXJhbWV0ZXJzID09PSIKbG9nICJSZXBvIElEOiAgICAgICRSRVBPX0lEIgpsb2cgIkZpbGVuYW1lOiAgICAgJEZJTEVOQU1FIgpsb2cgIlRhcmdldCBQYXRoOiAgJE1PREVMX1BBVEgiCmxvZyAiPT09PT09PT09PT09PT09PT09PT09PT09PT09IgoKbG9nICJTdGFydGluZyBtb2RlbCBkb3dubG9hZCAodGhpcyBtYXkgdGFrZSAxNS0zMCBtaW51dGVzIGRlcGVuZGluZyBvbiBtb2RlbCBzaXplKS4uLiIKRE9XTkxPQURfU1RBUlQ9JChkYXRlICslcykKCiMgVHJ5IHRoZSBkb3dubG9hZCB3aXRoIGVycm9yIGhhbmRsaW5nCmlmICEgdGltZW91dCA3MjAwIHN1ZG8gLXUgb3BjIGJhc2ggLWMgImV4cG9ydCBQQVRIPSRPUENfUEFUSF9QUkVGSVg6XCRQQVRIICYmIFwKICAgIGh1Z2dpbmdmYWNlLWNsaSBkb3dubG9hZCAnJFJFUE9fSUQnICckRklMRU5BTUUnIFwKICAgIC0tbG9jYWwtZGlyICckTU9ERUxfRElSJyBcCiAgICAtLWxvY2FsLWRpci11c2Utc3ltbGlua3MgRmFsc2UiIDI+JjEgfCB0ZWUgL3Zhci9sb2cvbW9kZWxfZG93bmxvYWQubG9nOyB0aGVuCiAgICAKICAgIGxvZyAiUHJpbWFyeSBkb3dubG9hZCBmYWlsZWQuIENoZWNraW5nIGVycm9yLi4uIgogICAgCiAgICAjIElmIGl0J3MgYSA0MDQsIHRyeSBhbHRlcm5hdGl2ZSBzb3VyY2VzCiAgICBpZiBncmVwIC1xICI0MDQiIC92YXIvbG9nL21vZGVsX2Rvd25sb2FkLmxvZyB8fCBncmVwIC1xICJSZXBvc2l0b3J5IE5vdCBGb3VuZCIgL3Zhci9sb2cvbW9kZWxfZG93bmxvYWQubG9nOyB0aGVuCiAgICAgICAgbG9nICJSZXBvc2l0b3J5IG5vdCBmb3VuZC4gVHJ5aW5nIGFsdGVybmF0aXZlIEdHVUYgc291cmNlcy4uLiIKICAgICAgICAKICAgICAgICAjIFRyeSBiYXJ0b3dza2kgaWYgd2UgaGF2ZW4ndCBhbHJlYWR5CiAgICAgICAgaWYgW1sgIiRSRVBPX0lEIiAhPSBiYXJ0b3dza2kvKiBdXTsgdGhlbgogICAgICAgICAgICBsb2cgIlRyeWluZyBiYXJ0b3dza2kncyBHR1VGIGNvbnZlcnNpb25zLi4uIgogICAgICAgICAgICBSRVBPX0lEPSJiYXJ0b3dza2kvJE1PREVMX0JBU0VOQU1FLUdHVUYiCiAgICAgICAgICAgIEZJTEVOQU1FPSIkTU9ERUxfQkFTRU5BTUUtUTRfS19NLmdndWYiCiAgICAgICAgICAgIE1PREVMX1BBVEg9IiRNT0RFTF9ESVIvJEZJTEVOQU1FIgogICAgICAgICAgICAKICAgICAgICAgICAgdGltZW91dCA3MjAwIHN1ZG8gLXUgb3BjIGJhc2ggLWMgImV4cG9ydCBQQVRIPSRPUENfUEFUSF9QUkVGSVg6XCRQQVRIICYmIFwKICAgICAgICAgICAgICAgIGh1Z2dpbmdmYWNlLWNsaSBkb3dubG9hZCAnJFJFUE9fSUQnICckRklMRU5BTUUnIFwKICAgICAgICAgICAgICAgIC0tbG9jYWwtZGlyICckTU9ERUxfRElSJyBcCiAgICAgICAgICAgICAgICAtLWxvY2FsLWRpci11c2Utc3ltbGlua3MgRmFsc2UiIHx8IGVycm9yX2V4aXQgIkZhaWxlZCB0byBkb3dubG9hZCBmcm9tIGJhcnRvd3NraSByZXBvc2l0b3J5IgogICAgICAgIGVsc2UKICAgICAgICAgICAgIyBUcnkgd2l0aCBkaWZmZXJlbnQgcXVhbnRpemF0aW9uIGxldmVscwogICAgICAgICAgICBsb2cgIlRyeWluZyBkaWZmZXJlbnQgcXVhbnRpemF0aW9uIGxldmVscy4uLiIKICAgICAgICAgICAgZm9yIFFVQU5UIGluICJRNF9LX00iICJRNV9LX00iICJRNF8wIiAiUThfMCI7IGRvCiAgICAgICAgICAgICAgICBsb2cgIkF0dGVtcHRpbmcgd2l0aCBxdWFudGl6YXRpb246ICRRVUFOVCIKICAgICAgICAgICAgICAgIEZJTEVOQU1FPSIkTU9ERUxfQkFTRU5BTUUtJFFVQU5ULmdndWYiCiAgICAgICAgICAgICAgICBNT0RFTF9QQVRIPSIkTU9ERUxfRElSLyRGSUxFTkFNRSIKICAgICAgICAgICAgICAgIAogICAgICAgICAgICAgICAgaWYgdGltZW91dCA3MjAwIHN1ZG8gLXUgb3BjIGJhc2ggLWMgImV4cG9ydCBQQVRIPSRPUENfUEFUSF9QUkVGSVg6XCRQQVRIICYmIFwKICAgICAgICAgICAgICAgICAgICBodWdnaW5nZmFjZS1jbGkgZG93bmxvYWQgJyRSRVBPX0lEJyAnJEZJTEVOQU1FJyBcCiAgICAgICAgICAgICAgICAgICAgLS1sb2NhbC1kaXIgJyRNT0RFTF9ESVInIFwKICAgICAgICAgICAgICAgICAgICAtLWxvY2FsLWRpci11c2Utc3ltbGlua3MgRmFsc2UiIDI+L2Rldi9udWxsOyB0aGVuCiAgICAgICAgICAgICAgICAgICAgbG9nICJTdWNjZXNzZnVsbHkgZG93bmxvYWRlZCB3aXRoIHF1YW50aXphdGlvbjogJFFVQU5UIgogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICBmaQogICAgICAgICAgICBkb25lCiAgICAgICAgICAgIAogICAgICAgICAgICAjIElmIGFsbCBmYWlsZWQsIGVycm9yIG91dAogICAgICAgICAgICBpZiBbICEgLWYgIiRNT0RFTF9QQVRIIiBdOyB0aGVuCiAgICAgICAgICAgICAgICBlcnJvcl9leGl0ICJDb3VsZCBub3QgZmluZCBjb21wYXRpYmxlIEdHVUYgbW9kZWwuIFBsZWFzZSBjaGVjayBtb2RlbF9pZCB2YXJpYWJsZSBvciB1c2UgYSBkaWZmZXJlbnQgbW9kZWwuIgogICAgICAgICAgICBmaQogICAgICAgIGZpCiAgICBlbHNlCiAgICAgICAgZXJyb3JfZXhpdCAiTW9kZWwgZG93bmxvYWQgZmFpbGVkIGZvciB1bmtub3duIHJlYXNvbi4gQ2hlY2sgL3Zhci9sb2cvbW9kZWxfZG93bmxvYWQubG9nIgogICAgZmkKZmkKCkRPV05MT0FEX0VORD0kKGRhdGUgKyVzKQpET1dOTE9BRF9USU1FPSQoKERPV05MT0FEX0VORCAtIERPV05MT0FEX1NUQVJUKSkKbG9nICJNb2RlbCBkb3dubG9hZCBjb21wbGV0ZWQgaW4gJERPV05MT0FEX1RJTUUgc2Vjb25kcyIKCiMgVmVyaWZpY2F0aW9uIHN0ZXAKaWYgc3VkbyAtdSBvcGMgWyAtZiAiJE1PREVMX1BBVEgiIF07IHRoZW4KICAgIE1PREVMX1NJWkU9JChzdWRvIC11IG9wYyBkdSAtaCAiJE1PREVMX1BBVEgiIHwgY3V0IC1mMSkKICAgIGxvZyAiU1VDQ0VTUzogTW9kZWwgZmlsZSBmb3VuZCBhdDogJE1PREVMX1BBVEgiCiAgICBsb2cgIk1vZGVsIHNpemU6ICRNT0RFTF9TSVpFIgplbHNlCiAgICBlcnJvcl9leGl0ICJNb2RlbCBmaWxlIHdhcyBOT1QgZm91bmQgYXQgcGF0aDogJE1PREVMX1BBVEgiCmZpCgpsb2cgIi0tLSBQaGFzZSA3OiBTdGFydGluZyBMTE0gU2VydmVyIC0tLSIKbG9nICJDcmVhdGluZyBzeXN0ZW1kIHNlcnZpY2UgZm9yIExMTSBzZXJ2ZXIuLi4iCgojIENyZWF0ZSBhIHN5c3RlbWQgc2VydmljZSBmaWxlIGZvciBiZXR0ZXIgcHJvY2VzcyBtYW5hZ2VtZW50CmNhdCA+IC9ldGMvc3lzdGVtZC9zeXN0ZW0vbGxtLXNlcnZlci5zZXJ2aWNlIDw8RU9GCltVbml0XQpEZXNjcmlwdGlvbj1MTE0gU2VydmVyIHVzaW5nIGxsYW1hLWNwcC1weXRob24KQWZ0ZXI9bmV0d29yay50YXJnZXQKCltTZXJ2aWNlXQpUeXBlPXNpbXBsZQpVc2VyPW9wYwpHcm91cD1vcGMKV29ya2luZ0RpcmVjdG9yeT0vaG9tZS9vcGMKRW52aXJvbm1lbnQ9IlBBVEg9JE9QQ19QQVRIX1BSRUZJWDovdXNyL2xvY2FsL2JpbjovdXNyL2JpbjovYmluIgpFeGVjU3RhcnQ9L3Vzci9iaW4vcHl0aG9uMy4xMSAtbSBsbGFtYV9jcHAuc2VydmVyIC0tbW9kZWwgJE1PREVMX1BBVEggLS1ob3N0IDAuMC4wLjAgLS1wb3J0IDgwMDAKUmVzdGFydD1hbHdheXMKUmVzdGFydFNlYz0xMApTdGFuZGFyZE91dHB1dD1hcHBlbmQ6L3Zhci9sb2cvbGxtX3NlcnZlci5sb2cKU3RhbmRhcmRFcnJvcj1hcHBlbmQ6L3Zhci9sb2cvbGxtX3NlcnZlcl9lcnJvci5sb2cKCltJbnN0YWxsXQpXYW50ZWRCeT1tdWx0aS11c2VyLnRhcmdldApFT0YKCmxvZyAiU2V0dGluZyBwZXJtaXNzaW9ucyBvbiBzZXJ2aWNlIGZpbGUuLi4iCmNobW9kIDY0NCAvZXRjL3N5c3RlbWQvc3lzdGVtL2xsbS1zZXJ2ZXIuc2VydmljZQoKbG9nICJSZWxvYWRpbmcgc3lzdGVtZCBkYWVtb24uLi4iCnN5c3RlbWN0bCBkYWVtb24tcmVsb2FkIHx8IGVycm9yX2V4aXQgIkZhaWxlZCB0byByZWxvYWQgc3lzdGVtZCIKCmxvZyAiU3RhcnRpbmcgTExNIHNlcnZlciBzZXJ2aWNlLi4uIgpzeXN0ZW1jdGwgc3RhcnQgbGxtLXNlcnZlci5zZXJ2aWNlIHx8IGVycm9yX2V4aXQgIkZhaWxlZCB0byBzdGFydCBMTE0gc2VydmVyIHNlcnZpY2UiCgpsb2cgIkVuYWJsaW5nIExMTSBzZXJ2ZXIgdG8gc3RhcnQgb24gYm9vdC4uLiIKc3lzdGVtY3RsIGVuYWJsZSBsbG0tc2VydmVyLnNlcnZpY2UgfHwgbG9nICJXQVJOSU5HOiBGYWlsZWQgdG8gZW5hYmxlIExMTSBzZXJ2ZXIgc2VydmljZSIKCmxvZyAiLS0tIFBoYXNlIDg6IEhlYWx0aCBDaGVjayAtLS0iCmxvZyAiV2FpdGluZyBmb3IgTExNIHNlcnZlciB0byBiZWNvbWUgaGVhbHRoeS4uLiIKSEVBTFRIX0NIRUNLX01BWF9BVFRFTVBUUz02MCAgIyAyIG1pbnV0ZXMgKDYwICogMiBzZWNvbmRzKQpIRUFMVEhfQ0hFQ0tfQVRURU1QVD0wClNFUlZFUl9IRUFMVEhZPWZhbHNlCgp3aGlsZSBbICRIRUFMVEhfQ0hFQ0tfQVRURU1QVCAtbHQgJEhFQUxUSF9DSEVDS19NQVhfQVRURU1QVFMgXTsgZG8KICBpZiBjdXJsIC1zIC1mIGh0dHA6Ly9sb2NhbGhvc3Q6ODAwMC9oZWFsdGggPiAvZGV2L251bGwgMj4mMSB8fCBcCiAgICAgY3VybCAtcyAtZiBodHRwOi8vbG9jYWxob3N0OjgwMDAvID4gL2Rldi9udWxsIDI+JjE7IHRoZW4KICAgIGxvZyAiU1VDQ0VTUzogTExNIHNlcnZlciBpcyByZXNwb25kaW5nIHRvIGhlYWx0aCBjaGVja3MiCiAgICBTRVJWRVJfSEVBTFRIWT10cnVlCiAgICBicmVhawogIGZpCiAgCiAgSEVBTFRIX0NIRUNLX0FUVEVNUFQ9JCgoSEVBTFRIX0NIRUNLX0FUVEVNUFQgKyAxKSkKICBsb2cgIkhlYWx0aCBjaGVjayBhdHRlbXB0ICRIRUFMVEhfQ0hFQ0tfQVRURU1QVC8kSEVBTFRIX0NIRUNLX01BWF9BVFRFTVBUUy4uLiIKICBzbGVlcCAyCmRvbmUKCmlmIFsgIiRTRVJWRVJfSEVBTFRIWSIgPSBmYWxzZSBdOyB0aGVuCiAgICBsb2cgIldBUk5JTkc6IFNlcnZlciBkaWQgbm90IHJlc3BvbmQgdG8gaGVhbHRoIGNoZWNrcyB3aXRoaW4gdGltZW91dCBwZXJpb2QiCiAgICBsb2cgIkNoZWNraW5nIHNlcnZlciBzdGF0dXMuLi4iCiAgICBzeXN0ZW1jdGwgc3RhdHVzIGxsbS1zZXJ2ZXIuc2VydmljZSAtLW5vLXBhZ2VyIHx8IHRydWUKICAgIGxvZyAiTGFzdCA1MCBsaW5lcyBvZiBzZXJ2ZXIgbG9nOiIKICAgIHRhaWwgLW4gNTAgL3Zhci9sb2cvbGxtX3NlcnZlci5sb2cgfHwgdHJ1ZQogICAgbG9nICJMYXN0IDUwIGxpbmVzIG9mIGVycm9yIGxvZzoiCiAgICB0YWlsIC1uIDUwIC92YXIvbG9nL2xsbV9zZXJ2ZXJfZXJyb3IubG9nIHx8IHRydWUKICAgIGVycm9yX2V4aXQgIkxMTSBzZXJ2ZXIgZmFpbGVkIHRvIHN0YXJ0IHByb3Blcmx5IgpmaQoKbG9nICItLS0gUGhhc2UgOTogRmluYWwgVmVyaWZpY2F0aW9uIC0tLSIKbG9nICJDaGVja2luZyBzeXN0ZW1kIHNlcnZpY2Ugc3RhdHVzLi4uIgpzeXN0ZW1jdGwgc3RhdHVzIGxsbS1zZXJ2ZXIuc2VydmljZSAtLW5vLXBhZ2VyIHx8IHRydWUKCmxvZyAiQ2hlY2tpbmcgbGlzdGVuaW5nIHBvcnRzLi4uIgpzcyAtdHVscG4gfCBncmVwIDo4MDAwIHx8IGxvZyAiV0FSTklORzogUG9ydCA4MDAwIG5vdCBzaG93aW5nIGluIG5ldHN0YXQiCgpsb2cgIkRpc2sgdXNhZ2UgYWZ0ZXIgc2V0dXA6IgpkZiAtaCAkTU9VTlRfUE9JTlQKCmxvZyAiPT09IFNUQVJUVVAgU0NSSVBUIENPTVBMRVRFRCBTVUNDRVNTRlVMTFkgPT09Igpsb2cgIlNlcnZlciBpcyByZWFkeSB0byBhY2NlcHQgcmVxdWVzdHMgb24gcG9ydCA4MDAwIgpsb2cgIlZpZXcgbG9nczogam91cm5hbGN0bCAtdSBsbG0tc2VydmVyLnNlcnZpY2UgLWYiCmxvZyAiU2VydmVyIHN0ZG91dDogdGFpbCAtZiAvdmFyL2xvZy9sbG1fc2VydmVyLmxvZyIKbG9nICJTZXJ2ZXIgc3RkZXJyOiB0YWlsIC1mIC92YXIvbG9nL2xsbV9zZXJ2ZXJfZXJyb3IubG9nIgoKIyBDcmVhdGUgYSBzdGF0dXMgZmlsZSB0byBpbmRpY2F0ZSBzdWNjZXNzZnVsIGNvbXBsZXRpb24KZWNobyAiJChkYXRlICcrJVktJW0tJWQgJUg6JU06JVMnKSAtIFN0YXJ0dXAgc2NyaXB0IGNvbXBsZXRlZCBzdWNjZXNzZnVsbHkiID4gL3Zhci9sb2cvc3RhcnR1cC1jb21wbGV0ZS5mbGFnCgpleGl0IDA="
+                    },
+                    "placement_constraint_details": [],
+                    "platform_config": [],
+                    "preemptible_instance_config": [],
+                    "preferred_maintenance_action": "",
+                    "security_attributes": {},
+                    "shape": "VM.Standard.E4.Flex",
+                    "shape_config": [
+                      {
+                        "baseline_ocpu_utilization": "",
+                        "memory_in_gbs": 16,
+                        "nvmes": 0,
+                        "ocpus": 1,
+                        "vcpus": 0
+                      }
+                    ],
+                    "source_details": [
+                      {
+                        "boot_volume_id": "",
+                        "boot_volume_size_in_gbs": "",
+                        "boot_volume_vpus_per_gb": "10",
+                        "image_id": "ocid1.image.oc1.ap-singapore-1.aaaaaaaa5bdiclb4vws7ugbpntw2ycqntweoiix6sk4q3fo33e2shilim62a",
+                        "instance_source_image_filter_details": [],
+                        "kms_key_id": "",
+                        "source_type": "image"
+                      }
+                    ]
+                  }
+                ],
+                "options": [],
+                "secondary_vnics": []
+              }
+            ],
+            "instance_id": null,
+            "source": null,
+            "time_created": "2025-10-10 07:34:37.716 +0000 UTC",
+            "timeouts": null
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "instance_details"
+              },
+              {
+                "type": "index",
+                "value": {
+                  "value": 0,
+                  "type": "number"
+                }
+              },
+              {
+                "type": "get_attr",
+                "value": "launch_details"
+              },
+              {
+                "type": "index",
+                "value": {
+                  "value": 0,
+                  "type": "number"
+                }
+              },
+              {
+                "type": "get_attr",
+                "value": "metadata"
+              },
+              {
+                "type": "index",
+                "value": {
+                  "value": "user_data",
+                  "type": "string"
+                }
+              }
+            ]
+          ],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_core_images.LatestImage",
+            "data.oci_core_services.all_oci_services",
+            "data.oci_identity_availability_domains.ADs",
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_nat_gateway.YKDemoNAT",
+            "oci_core_route_table.YKDemoPrivateRT",
+            "oci_core_security_list.YKDemoPrivateSL",
+            "oci_core_service_gateway.YKDemoSGW",
+            "oci_core_subnet.YKDemoPrivateSubnet",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_instance_pool",
+      "name": "YKDemoInstancePool",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "actual_size": 2,
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:35:21.243Z"
+            },
+            "display_name": "YKDemoInstancePool",
+            "freeform_tags": {},
+            "id": "ocid1.instancepool.oc1.ap-singapore-1.aaaaaaaapeene5647775uqsnf2y4ijntm4gdby3rk27wr6qlbsi7j2ymtiea",
+            "instance_configuration_id": "ocid1.instanceconfiguration.oc1.ap-singapore-1.aaaaaaaa5qmefjt2mdfvwu5bhnejvzhwa6m4cappwgv7cy5fogkctd2pyr4a",
+            "instance_display_name_formatter": null,
+            "instance_hostname_formatter": null,
+            "load_balancers": [
+              {
+                "backend_set_name": "YKDemoBackendSet",
+                "id": "ocid1.loadbalancerattachment.oc1.ap-singapore-1.aaaaaaaaujr46ednlowzr73y55vynt2waiikjow2bkveanlkcbw73hssxkna",
+                "instance_pool_id": "ocid1.instancepool.oc1.ap-singapore-1.aaaaaaaapeene5647775uqsnf2y4ijntm4gdby3rk27wr6qlbsi7j2ymtiea",
+                "load_balancer_id": "ocid1.loadbalancer.oc1.ap-singapore-1.aaaaaaaao7bn6ti3iztnol3nl4junr2eu2tfz7wanuzmklaxnnyl2yjon44a",
+                "port": 8000,
+                "state": "ATTACHED",
+                "vnic_selection": "PrimaryVnic"
+              }
+            ],
+            "placement_configurations": [
+              {
+                "availability_domain": "vBla:AP-SINGAPORE-1-AD-1",
+                "fault_domains": [
+                  "FAULT-DOMAIN-1",
+                  "FAULT-DOMAIN-2"
+                ],
+                "primary_subnet_id": "ocid1.subnet.oc1.ap-singapore-1.aaaaaaaa53xnbb2fhlmigpqlnu6wqxwtoyj75zaugp7n5qmft5yl7n3zcu4a",
+                "primary_vnic_subnets": [],
+                "secondary_vnic_subnets": []
+              }
+            ],
+            "size": 2,
+            "state": "RUNNING",
+            "time_created": "2025-10-10 07:35:21.552 +0000 UTC",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjozNjAwMDAwMDAwMDAwLCJkZWxldGUiOjM2MDAwMDAwMDAwMDAsInVwZGF0ZSI6MzYwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_core_images.LatestImage",
+            "data.oci_core_services.all_oci_services",
+            "data.oci_identity_availability_domains.ADs",
+            "data.oci_identity_fault_domains.FDs",
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_instance_configuration.YKDemoInstanceConfig",
+            "oci_core_internet_gateway.YKDemoIGW",
+            "oci_core_nat_gateway.YKDemoNAT",
+            "oci_core_route_table.YKDemoPrivateRT",
+            "oci_core_route_table.YKDemoPublicRT",
+            "oci_core_security_list.YKDemoPrivateSL",
+            "oci_core_security_list.YKDemoPublicSL",
+            "oci_core_service_gateway.YKDemoSGW",
+            "oci_core_subnet.YKDemoPrivateSubnet",
+            "oci_core_subnet.YKDemoPublicSubnet",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment",
+            "oci_load_balancer_backend_set.YKDemoBackendSet",
+            "oci_load_balancer_load_balancer.YKDemoLB"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_internet_gateway",
+      "name": "YKDemoIGW",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.095Z"
+            },
+            "display_name": "YKDemoIGW",
+            "enabled": true,
+            "freeform_tags": {},
+            "id": "ocid1.internetgateway.oc1.ap-singapore-1.aaaaaaaaigall74vggftypefyvvo2o2tqyvzgtixbriyonr2gydppb356nfa",
+            "route_table_id": null,
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:30.14 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_nat_gateway",
+      "name": "YKDemoNAT",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "block_traffic": false,
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.108Z"
+            },
+            "display_name": "YKDemoNAT",
+            "freeform_tags": {},
+            "id": "ocid1.natgateway.oc1.ap-singapore-1.aaaaaaaalvjnbre6jfwhulsdomlyodlrytstsmyrtztfrt6nsbgbn4ohjjma",
+            "nat_ip": "161.118.237.120",
+            "public_ip_id": "ocid1.publicip.oc1.ap-singapore-1.aaaaaaaatrdhhsbtnzwpthu3xvcci3hdlyt3nrpruglnov435fzlbcccnxza",
+            "route_table_id": null,
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:30.259 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_route_table",
+      "name": "YKDemoPrivateRT",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:34.937Z"
+            },
+            "display_name": "YKDemoPrivateRT",
+            "freeform_tags": {},
+            "id": "ocid1.routetable.oc1.ap-singapore-1.aaaaaaaa23mcnmoimrhzyij7utor6l7fr47fahj5tz7zg75pobj75tt36aiq",
+            "route_rules": [
+              {
+                "cidr_block": "",
+                "description": "",
+                "destination": "0.0.0.0/0",
+                "destination_type": "CIDR_BLOCK",
+                "network_entity_id": "ocid1.natgateway.oc1.ap-singapore-1.aaaaaaaalvjnbre6jfwhulsdomlyodlrytstsmyrtztfrt6nsbgbn4ohjjma",
+                "route_type": "STATIC"
+              },
+              {
+                "cidr_block": "",
+                "description": "",
+                "destination": "all-sin-services-in-oracle-services-network",
+                "destination_type": "SERVICE_CIDR_BLOCK",
+                "network_entity_id": "ocid1.servicegateway.oc1.ap-singapore-1.aaaaaaaa3hx6tadrqkk5776v74qdto33kzox6zszrcbdcieh5xqq7qxjzova",
+                "route_type": "STATIC"
+              }
+            ],
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:34.974 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_core_services.all_oci_services",
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_nat_gateway.YKDemoNAT",
+            "oci_core_service_gateway.YKDemoSGW",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_route_table",
+      "name": "YKDemoPublicRT",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.553Z"
+            },
+            "display_name": "YKDemoPublicRT",
+            "freeform_tags": {},
+            "id": "ocid1.routetable.oc1.ap-singapore-1.aaaaaaaacuhcqvwly5cxbvmsuah3bw6ee277mfjodhwr3y3gjbg3skou7vjq",
+            "route_rules": [
+              {
+                "cidr_block": "",
+                "description": "",
+                "destination": "0.0.0.0/0",
+                "destination_type": "CIDR_BLOCK",
+                "network_entity_id": "ocid1.internetgateway.oc1.ap-singapore-1.aaaaaaaaigall74vggftypefyvvo2o2tqyvzgtixbriyonr2gydppb356nfa",
+                "route_type": "STATIC"
+              }
+            ],
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:30.589 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_internet_gateway.YKDemoIGW",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_security_list",
+      "name": "YKDemoPrivateSL",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.114Z"
+            },
+            "display_name": "YKDemoPrivateSL",
+            "egress_security_rules": [
+              {
+                "description": "",
+                "destination": "0.0.0.0/0",
+                "destination_type": "CIDR_BLOCK",
+                "icmp_options": [],
+                "protocol": "all",
+                "stateless": false,
+                "tcp_options": [],
+                "udp_options": []
+              }
+            ],
+            "freeform_tags": {},
+            "id": "ocid1.securitylist.oc1.ap-singapore-1.aaaaaaaa2xei7nuryfrpwj6emvt3shxa6bbtpraquyxqrm7ky2gagegxdknq",
+            "ingress_security_rules": [
+              {
+                "description": "Allow SSH from Bastion/Public Subnet.",
+                "icmp_options": [],
+                "protocol": "6",
+                "source": "10.0.1.0/24",
+                "source_type": "CIDR_BLOCK",
+                "stateless": false,
+                "tcp_options": [
+                  {
+                    "max": 22,
+                    "min": 22,
+                    "source_port_range": []
+                  }
+                ],
+                "udp_options": []
+              },
+              {
+                "description": "Allow traffic from LB on port 8000.",
+                "icmp_options": [],
+                "protocol": "6",
+                "source": "10.0.1.0/24",
+                "source_type": "CIDR_BLOCK",
+                "stateless": false,
+                "tcp_options": [
+                  {
+                    "max": 8000,
+                    "min": 8000,
+                    "source_port_range": []
+                  }
+                ],
+                "udp_options": []
+              }
+            ],
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:30.142 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_security_list",
+      "name": "YKDemoPublicSL",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.093Z"
+            },
+            "display_name": "YKDemoPublicSL",
+            "egress_security_rules": [
+              {
+                "description": "",
+                "destination": "0.0.0.0/0",
+                "destination_type": "CIDR_BLOCK",
+                "icmp_options": [],
+                "protocol": "all",
+                "stateless": false,
+                "tcp_options": [],
+                "udp_options": []
+              }
+            ],
+            "freeform_tags": {},
+            "id": "ocid1.securitylist.oc1.ap-singapore-1.aaaaaaaasdrwaob6gfdx33wyhh4v3as7tvridib6d43ihnq4qbm4bynyhbnq",
+            "ingress_security_rules": [
+              {
+                "description": "",
+                "icmp_options": [],
+                "protocol": "6",
+                "source": "0.0.0.0/0",
+                "source_type": "CIDR_BLOCK",
+                "stateless": false,
+                "tcp_options": [
+                  {
+                    "max": 443,
+                    "min": 443,
+                    "source_port_range": []
+                  }
+                ],
+                "udp_options": []
+              },
+              {
+                "description": "Allow SSH to Bastion.",
+                "icmp_options": [],
+                "protocol": "6",
+                "source": "0.0.0.0/0",
+                "source_type": "CIDR_BLOCK",
+                "stateless": false,
+                "tcp_options": [
+                  {
+                    "max": 22,
+                    "min": 22,
+                    "source_port_range": []
+                  }
+                ],
+                "udp_options": []
+              },
+              {
+                "description": "Allow inbound web traffic.",
+                "icmp_options": [],
+                "protocol": "6",
+                "source": "0.0.0.0/0",
+                "source_type": "CIDR_BLOCK",
+                "stateless": false,
+                "tcp_options": [
+                  {
+                    "max": 80,
+                    "min": 80,
+                    "source_port_range": []
+                  }
+                ],
+                "udp_options": []
+              }
+            ],
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:30.122 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_service_gateway",
+      "name": "YKDemoSGW",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "block_traffic": false,
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.047Z"
+            },
+            "display_name": "YKDemoSGW",
+            "freeform_tags": {},
+            "id": "ocid1.servicegateway.oc1.ap-singapore-1.aaaaaaaa3hx6tadrqkk5776v74qdto33kzox6zszrcbdcieh5xqq7qxjzova",
+            "route_table_id": null,
+            "services": [
+              {
+                "service_id": "ocid1.service.oc1.ap-singapore-1.aaaaaaaagnk23xjbfwkz2vlbnad4pvhi4l5idlqismigynvidjildotx2rwq",
+                "service_name": "All SIN Services In Oracle Services Network"
+              }
+            ],
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:32.838 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_core_services.all_oci_services",
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_subnet",
+      "name": "YKDemoPrivateSubnet",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "availability_domain": null,
+            "cidr_block": "10.0.2.0/24",
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:35.348Z"
+            },
+            "dhcp_options_id": "ocid1.dhcpoptions.oc1.ap-singapore-1.aaaaaaaa4thobhl2l2ldsc7qxh5v45amcaeflx5cdn4gl6n6mbxziddlvjba",
+            "display_name": "YKDemoPrivateSubnet",
+            "dns_label": "private",
+            "freeform_tags": {},
+            "id": "ocid1.subnet.oc1.ap-singapore-1.aaaaaaaa53xnbb2fhlmigpqlnu6wqxwtoyj75zaugp7n5qmft5yl7n3zcu4a",
+            "ipv6cidr_block": null,
+            "ipv6cidr_blocks": [],
+            "ipv6virtual_router_ip": null,
+            "prohibit_internet_ingress": true,
+            "prohibit_public_ip_on_vnic": true,
+            "route_table_id": "ocid1.routetable.oc1.ap-singapore-1.aaaaaaaa23mcnmoimrhzyij7utor6l7fr47fahj5tz7zg75pobj75tt36aiq",
+            "security_list_ids": [
+              "ocid1.securitylist.oc1.ap-singapore-1.aaaaaaaa2xei7nuryfrpwj6emvt3shxa6bbtpraquyxqrm7ky2gagegxdknq"
+            ],
+            "state": "AVAILABLE",
+            "subnet_domain_name": "private.ykdemovcn.oraclevcn.com",
+            "time_created": "2025-10-10 07:34:35.392 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq",
+            "virtual_router_ip": "10.0.2.1",
+            "virtual_router_mac": "00:00:17:9A:60:B5"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_core_services.all_oci_services",
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_nat_gateway.YKDemoNAT",
+            "oci_core_route_table.YKDemoPrivateRT",
+            "oci_core_security_list.YKDemoPrivateSL",
+            "oci_core_service_gateway.YKDemoSGW",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_subnet",
+      "name": "YKDemoPublicSubnet",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "availability_domain": null,
+            "cidr_block": "10.0.1.0/24",
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:30.988Z"
+            },
+            "dhcp_options_id": "ocid1.dhcpoptions.oc1.ap-singapore-1.aaaaaaaa4thobhl2l2ldsc7qxh5v45amcaeflx5cdn4gl6n6mbxziddlvjba",
+            "display_name": "YKDemoPublicSubnet",
+            "dns_label": "public",
+            "freeform_tags": {},
+            "id": "ocid1.subnet.oc1.ap-singapore-1.aaaaaaaatavjr5dd57tfssnaf7okicvblnf55pj22jqdrkurxeqmryreciga",
+            "ipv6cidr_block": null,
+            "ipv6cidr_blocks": [],
+            "ipv6virtual_router_ip": null,
+            "prohibit_internet_ingress": false,
+            "prohibit_public_ip_on_vnic": false,
+            "route_table_id": "ocid1.routetable.oc1.ap-singapore-1.aaaaaaaacuhcqvwly5cxbvmsuah3bw6ee277mfjodhwr3y3gjbg3skou7vjq",
+            "security_list_ids": [
+              "ocid1.securitylist.oc1.ap-singapore-1.aaaaaaaasdrwaob6gfdx33wyhh4v3as7tvridib6d43ihnq4qbm4bynyhbnq"
+            ],
+            "state": "AVAILABLE",
+            "subnet_domain_name": "public.ykdemovcn.oraclevcn.com",
+            "time_created": "2025-10-10 07:34:31.031 +0000 UTC",
+            "timeouts": null,
+            "vcn_id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq",
+            "virtual_router_ip": "10.0.1.1",
+            "virtual_router_mac": "00:00:17:9A:60:B5"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_internet_gateway.YKDemoIGW",
+            "oci_core_route_table.YKDemoPublicRT",
+            "oci_core_security_list.YKDemoPublicSL",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_core_virtual_network",
+      "name": "YKDemoVCN",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "byoipv6cidr_blocks": [],
+            "byoipv6cidr_details": [],
+            "cidr_block": "10.0.0.0/16",
+            "cidr_blocks": [
+              "10.0.0.0/16"
+            ],
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "default_dhcp_options_id": "ocid1.dhcpoptions.oc1.ap-singapore-1.aaaaaaaa4thobhl2l2ldsc7qxh5v45amcaeflx5cdn4gl6n6mbxziddlvjba",
+            "default_route_table_id": "ocid1.routetable.oc1.ap-singapore-1.aaaaaaaa5qoeh375p6keieyqy4mhapr7lh7gewvxuqegj35thy2egkliyoga",
+            "default_security_list_id": "ocid1.securitylist.oc1.ap-singapore-1.aaaaaaaay5iuloaqb6lbkdutsjw6zh3lp7ifohe2saeaxuhmif2bxwuz3oma",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:29.658Z"
+            },
+            "display_name": "YKDemoVCN",
+            "dns_label": "ykdemovcn",
+            "freeform_tags": {},
+            "id": "ocid1.vcn.oc1.ap-singapore-1.amaaaaaadmcqrriazaoskhiwtn44x2qpwh3fgmp7buqpu5pd45lm4g7rm4zq",
+            "ipv6cidr_blocks": [],
+            "ipv6private_cidr_blocks": [],
+            "is_ipv6enabled": false,
+            "is_oracle_gua_allocation_enabled": null,
+            "security_attributes": {},
+            "state": "AVAILABLE",
+            "time_created": "2025-10-10 07:34:29.705 +0000 UTC",
+            "timeouts": null,
+            "vcn_domain_name": "ykdemovcn.oraclevcn.com"
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_identity_compartment",
+      "name": "YKDemoCompartment",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"].homeregion",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaapyzwqkijpew7yipg3fgsujlsjn6pa7uevjesxixpa66ezocko2uq",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-09-24T04:19:17.315Z"
+            },
+            "description": "YK Demo Compartment Terraform",
+            "enable_delete": null,
+            "freeform_tags": {},
+            "id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "inactive_state": null,
+            "is_accessible": true,
+            "name": "YKDemoCompartment",
+            "state": "ACTIVE",
+            "time_created": "2025-09-24 04:19:17.372 +0000 UTC",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiZGVsZXRlIjo1NDAwMDAwMDAwMDAwfX0=",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_load_balancer_backend_set",
+      "name": "YKDemoBackendSet",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "backend": [
+              {
+                "backup": false,
+                "drain": false,
+                "ip_address": "10.0.2.15",
+                "max_connections": 0,
+                "name": "10.0.2.15:8000",
+                "offline": false,
+                "port": 8000,
+                "weight": 1
+              },
+              {
+                "backup": false,
+                "drain": false,
+                "ip_address": "10.0.2.209",
+                "max_connections": 0,
+                "name": "10.0.2.209:8000",
+                "offline": false,
+                "port": 8000,
+                "weight": 1
+              }
+            ],
+            "backend_max_connections": null,
+            "health_checker": [
+              {
+                "interval_ms": 10000,
+                "is_force_plain_text": false,
+                "port": 8000,
+                "protocol": "HTTP",
+                "response_body_regex": ".*",
+                "retries": 3,
+                "return_code": 200,
+                "timeout_in_millis": 3000,
+                "url_path": "/v1/models"
+              }
+            ],
+            "id": "loadBalancers/ocid1.loadbalancer.oc1.ap-singapore-1.aaaaaaaao7bn6ti3iztnol3nl4junr2eu2tfz7wanuzmklaxnnyl2yjon44a/backendSets/YKDemoBackendSet",
+            "lb_cookie_session_persistence_configuration": [],
+            "load_balancer_id": "ocid1.loadbalancer.oc1.ap-singapore-1.aaaaaaaao7bn6ti3iztnol3nl4junr2eu2tfz7wanuzmklaxnnyl2yjon44a",
+            "name": "YKDemoBackendSet",
+            "policy": "ROUND_ROBIN",
+            "session_persistence_configuration": [],
+            "ssl_configuration": [],
+            "state": "SUCCEEDED",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_internet_gateway.YKDemoIGW",
+            "oci_core_route_table.YKDemoPublicRT",
+            "oci_core_security_list.YKDemoPublicSL",
+            "oci_core_subnet.YKDemoPublicSubnet",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment",
+            "oci_load_balancer_load_balancer.YKDemoLB"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_load_balancer_listener",
+      "name": "YKDemoListener",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "connection_configuration": [
+              {
+                "backend_tcp_proxy_protocol_options": [],
+                "backend_tcp_proxy_protocol_version": 0,
+                "idle_timeout_in_seconds": "60"
+              }
+            ],
+            "default_backend_set_name": "YKDemoBackendSet",
+            "hostname_names": [],
+            "id": "loadBalancers/ocid1.loadbalancer.oc1.ap-singapore-1.aaaaaaaao7bn6ti3iztnol3nl4junr2eu2tfz7wanuzmklaxnnyl2yjon44a/listeners/YKDemoListener",
+            "load_balancer_id": "ocid1.loadbalancer.oc1.ap-singapore-1.aaaaaaaao7bn6ti3iztnol3nl4junr2eu2tfz7wanuzmklaxnnyl2yjon44a",
+            "name": "YKDemoListener",
+            "path_route_set_name": null,
+            "port": 80,
+            "protocol": "HTTP",
+            "routing_policy_name": null,
+            "rule_set_names": [],
+            "ssl_configuration": [],
+            "state": "SUCCEEDED",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_internet_gateway.YKDemoIGW",
+            "oci_core_route_table.YKDemoPublicRT",
+            "oci_core_security_list.YKDemoPublicSL",
+            "oci_core_subnet.YKDemoPublicSubnet",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment",
+            "oci_load_balancer_backend_set.YKDemoBackendSet",
+            "oci_load_balancer_load_balancer.YKDemoLB"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "oci_load_balancer_load_balancer",
+      "name": "YKDemoLB",
+      "provider": "provider[\"registry.terraform.io/hashicorp/oci\"]",
+      "instances": [
+        {
+          "schema_version": 0,
+          "attributes": {
+            "compartment_id": "ocid1.compartment.oc1..aaaaaaaakbw56ujpigbrpe3z6fskh6jjfbpztyuumwpz4wp6enrwifzqx5za",
+            "defined_tags": {
+              "Oracle-Tags.CreatedBy": "default/yew.keong.eng@oracle.com",
+              "Oracle-Tags.CreatedOn": "2025-10-10T07:34:34.581Z"
+            },
+            "display_name": "YKDemoLB",
+            "freeform_tags": {},
+            "id": "ocid1.loadbalancer.oc1.ap-singapore-1.aaaaaaaao7bn6ti3iztnol3nl4junr2eu2tfz7wanuzmklaxnnyl2yjon44a",
+            "ip_address_details": [
+              {
+                "ip_address": "138.2.69.10",
+                "is_public": true,
+                "reserved_ip": []
+              }
+            ],
+            "ip_addresses": [
+              "138.2.69.10"
+            ],
+            "ip_mode": "IPV4",
+            "ipv6subnet_cidr": null,
+            "is_delete_protection_enabled": null,
+            "is_private": false,
+            "is_request_id_enabled": null,
+            "network_security_group_ids": [],
+            "request_id_header": null,
+            "reserved_ips": [],
+            "security_attributes": {},
+            "shape": "flexible",
+            "shape_details": [
+              {
+                "maximum_bandwidth_in_mbps": 100,
+                "minimum_bandwidth_in_mbps": 10
+              }
+            ],
+            "state": "ACTIVE",
+            "subnet_ids": [
+              "ocid1.subnet.oc1.ap-singapore-1.aaaaaaaatavjr5dd57tfssnaf7okicvblnf55pj22jqdrkurxeqmryreciga"
+            ],
+            "system_tags": {},
+            "time_created": "2025-10-10 07:34:34.808 +0000 UTC",
+            "timeouts": null
+          },
+          "sensitive_attributes": [],
+          "private": "eyJlMmJmYjczMC1lY2FhLTExZTYtOGY4OC0zNDM2M2JjN2M0YzAiOnsiY3JlYXRlIjoxMjAwMDAwMDAwMDAwLCJkZWxldGUiOjEyMDAwMDAwMDAwMDAsInVwZGF0ZSI6MTIwMDAwMDAwMDAwMH19",
+          "dependencies": [
+            "data.oci_identity_region_subscriptions.home_region_subscriptions",
+            "oci_core_internet_gateway.YKDemoIGW",
+            "oci_core_route_table.YKDemoPublicRT",
+            "oci_core_security_list.YKDemoPublicSL",
+            "oci_core_subnet.YKDemoPublicSubnet",
+            "oci_core_virtual_network.YKDemoVCN",
+            "oci_identity_compartment.YKDemoCompartment"
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "managed",
+      "type": "tls_private_key",
+      "name": "public_private_key_pair",
+      "provider": "provider[\"registry.terraform.io/hashicorp/tls\"]",
+      "instances": [
+        {
+          "schema_version": 1,
+          "attributes": {
+            "algorithm": "RSA",
+            "ecdsa_curve": "P224",
+            "id": "178ab857a1324d4b94c8046582cbc77f2fd53f2f",
+            "private_key_openssh": "-----BEGIN OPENSSH PRIVATE KEY-----\nb3BlbnNzaC1rZXktdjEAAAAABG5vbmUAAAAEbm9uZQAAAAAAAAABAAABFwAAAAdz\nc2gtcnNhAAAAAwEAAQAAAQEAyl+DzLlpbRysupbUxYZwVOZIcqFsOju3zZNNsPJX\nR5YmUUEpkAWjUGbe8iQCazQ7FrjsvpjtAaxWEA8o0mrI+rJwJ6z1XQuvn/8fb2qz\n0OEEaRL007/PSg73lSzXAZNCjQNUkY1vBvYm+puQV+YXMyzOAf1pqC3sCj6eay+7\nG9PGstBEl/JM8K/etyIxrCgYOAk15g/d975sTfoF/3SThOyA87Lq3A1O/mnSkk+Y\nIeFFzpv4Ij9tnJfmXAzs3Z5U6Ro8Ng6FtkNgF+L97dYtw1LuXcrzfCVKqmnOxECT\nXD2E2rmsgzbuCVgae4A95xtu7TktrZN3Rvw7qV3yOYBs2wAAA7gzskOlM7JDpQAA\nAAdzc2gtcnNhAAABAQDKX4PMuWltHKy6ltTFhnBU5khyoWw6O7fNk02w8ldHliZR\nQSmQBaNQZt7yJAJrNDsWuOy+mO0BrFYQDyjSasj6snAnrPVdC6+f/x9varPQ4QRp\nEvTTv89KDveVLNcBk0KNA1SRjW8G9ib6m5BX5hczLM4B/WmoLewKPp5rL7sb08ay\n0ESX8kzwr963IjGsKBg4CTXmD933vmxN+gX/dJOE7IDzsurcDU7+adKST5gh4UXO\nm/giP22cl+ZcDOzdnlTpGjw2DoW2Q2AX4v3t1i3DUu5dyvN8JUqqac7EQJNcPYTa\nuayDNu4JWBp7gD3nG27tOS2tk3dG/DupXfI5gGzbAAAAAwEAAQAAAQAVnF6QQaqC\n9uFxKYM+Nq2PO2o4J4nNrCvkHZtZzn9Iiz27RpigIyH+B4Y+WF8TwKegtQ2/Csig\neZ1VKLFEyxd8QgrdCcjH72QJU26xcLUUFLtqVxZi+GQz9eY1fWzWY7njIhxpUK+v\nECE4eN1QracDlYDIUJ30UjcXHvm+24GBJosaMuI24Puuq1bp7MaTIipPrVaNRzdl\nDCJbTrOcLgE3Tvu3TDCcBcFIF4zp0vjTbz5G9AZqkgrpePIn6MVgWZ+EUN+UbETT\nmf4wIKhVVp3NPmcm7uuW+tHG+OP+fPwk1n9MaIDQSvXhhSGT35owSiEPXnrjLq6r\nNZvsODnGNiCVAAAAgCx5oXAKF8QJinEdMa7hKa3BMcKbywZbEvgG4bjJx30+mYFq\nr76Zw+BcChLyaUogIoQJdMxJrkpWVBbKhdfjQ9e0FPWhe6vh57WrAYqqXHsnSjtQ\ncOJi9BXMppEpYtgh6idmnk+oOsE9xCJ3iy5IjWCkVtkq1X0F/zqV6AC9i2APAAAA\ngQDSibfjA+mvZLmUBDGqtri0swa7cDgmdOaD96EJ7W9CRv4PjdBwgNVn5B6oxKw5\nGBvw1B5/hZcODORCRIhNdyb1jQ10Ai5FskvcwnGMOEOj54GY3fpsJJo2RV0oTVsh\nBJG7ZdkM0b1g9lbRi8tO5XY5zRzl4B/0+5Zyy1CLRyAbxwAAAIEA9hJ0A/GrWrX4\n+jJWlVZz7TWunK0Mmqig82LpEspbl+bPg6i3699Poa5MqbBhAs6VQlDcatrKAjE0\nUnh0rpODgN5QDhzyQZfYWu10NRRL2A1NTg+2+ir+OMfJ/FtjsfXVqktisQoPTNws\nGO0Hp8Wy1ruSJdUvZ2BK4DFkjW4zXk0AAAAAAQID\n-----END OPENSSH PRIVATE KEY-----\n",
+            "private_key_pem": "-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAyl+DzLlpbRysupbUxYZwVOZIcqFsOju3zZNNsPJXR5YmUUEp\nkAWjUGbe8iQCazQ7FrjsvpjtAaxWEA8o0mrI+rJwJ6z1XQuvn/8fb2qz0OEEaRL0\n07/PSg73lSzXAZNCjQNUkY1vBvYm+puQV+YXMyzOAf1pqC3sCj6eay+7G9PGstBE\nl/JM8K/etyIxrCgYOAk15g/d975sTfoF/3SThOyA87Lq3A1O/mnSkk+YIeFFzpv4\nIj9tnJfmXAzs3Z5U6Ro8Ng6FtkNgF+L97dYtw1LuXcrzfCVKqmnOxECTXD2E2rms\ngzbuCVgae4A95xtu7TktrZN3Rvw7qV3yOYBs2wIDAQABAoIBABWcXpBBqoL24XEp\ngz42rY87ajgnic2sK+Qdm1nOf0iLPbtGmKAjIf4Hhj5YXxPAp6C1Db8KyKB5nVUo\nsUTLF3xCCt0JyMfvZAlTbrFwtRQUu2pXFmL4ZDP15jV9bNZjueMiHGlQr68QITh4\n3VCtpwOVgMhQnfRSNxce+b7bgYEmixoy4jbg+66rVunsxpMiKk+tVo1HN2UMIltO\ns5wuATdO+7dMMJwFwUgXjOnS+NNvPkb0BmqSCul48ifoxWBZn4RQ35RsRNOZ/jAg\nqFVWnc0+Zybu65b60cb44/58/CTWf0xogNBK9eGFIZPfmjBKIQ9eeuMurqs1m+w4\nOcY2IJUCgYEA0om34wPpr2S5lAQxqra4tLMGu3A4JnTmg/ehCe1vQkb+D43QcIDV\nZ+QeqMSsORgb8NQef4WXDgzkQkSITXcm9Y0NdAIuRbJL3MJxjDhDo+eBmN36bCSa\nNkVdKE1bIQSRu2XZDNG9YPZW0YvLTuV2Oc0c5eAf9PuWcstQi0cgG8cCgYEA9hJ0\nA/GrWrX4+jJWlVZz7TWunK0Mmqig82LpEspbl+bPg6i3699Poa5MqbBhAs6VQlDc\natrKAjE0Unh0rpODgN5QDhzyQZfYWu10NRRL2A1NTg+2+ir+OMfJ/FtjsfXVqkti\nsQoPTNwsGO0Hp8Wy1ruSJdUvZ2BK4DFkjW4zXk0CgYAml4HyhewW72KpBB/KiBXR\nYaORRh+0xObgN8r4E+K6BmNZnIghpyv3EDSigPKEwKuWeHtiqq0msSxCDWfisz2b\n8xANPL0Yn3cSbz37EvErISt7Ru05V3hBDHPoCE30/m5sKF4h4GxTUrRVUsegnaUP\nMU7jwDJ7aIaKYkRQU2hKTwKBgQC+q+HVxIeAjIzWYfcRVKITZotcwAKKPKwqq7Pq\naX67n4+gdzW8wZbUs1iYDCG/qQ+jCUEiU1JAjJv8Y3YWaBt32cuyg9970AtHucNX\n9dgnG3eRSz//bRz8JmNu9em0VccwY6WfhSoB5oEM9239JIXFOiauxhgrREQAoIVH\nyeJn6QKBgCx5oXAKF8QJinEdMa7hKa3BMcKbywZbEvgG4bjJx30+mYFqr76Zw+Bc\nChLyaUogIoQJdMxJrkpWVBbKhdfjQ9e0FPWhe6vh57WrAYqqXHsnSjtQcOJi9BXM\nppEpYtgh6idmnk+oOsE9xCJ3iy5IjWCkVtkq1X0F/zqV6AC9i2AP\n-----END RSA PRIVATE KEY-----\n",
+            "private_key_pem_pkcs8": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDKX4PMuWltHKy6\nltTFhnBU5khyoWw6O7fNk02w8ldHliZRQSmQBaNQZt7yJAJrNDsWuOy+mO0BrFYQ\nDyjSasj6snAnrPVdC6+f/x9varPQ4QRpEvTTv89KDveVLNcBk0KNA1SRjW8G9ib6\nm5BX5hczLM4B/WmoLewKPp5rL7sb08ay0ESX8kzwr963IjGsKBg4CTXmD933vmxN\n+gX/dJOE7IDzsurcDU7+adKST5gh4UXOm/giP22cl+ZcDOzdnlTpGjw2DoW2Q2AX\n4v3t1i3DUu5dyvN8JUqqac7EQJNcPYTauayDNu4JWBp7gD3nG27tOS2tk3dG/Dup\nXfI5gGzbAgMBAAECggEAFZxekEGqgvbhcSmDPjatjztqOCeJzawr5B2bWc5/SIs9\nu0aYoCMh/geGPlhfE8CnoLUNvwrIoHmdVSixRMsXfEIK3QnIx+9kCVNusXC1FBS7\nalcWYvhkM/XmNX1s1mO54yIcaVCvrxAhOHjdUK2nA5WAyFCd9FI3Fx75vtuBgSaL\nGjLiNuD7rqtW6ezGkyIqT61WjUc3ZQwiW06znC4BN077t0wwnAXBSBeM6dL4028+\nRvQGapIK6XjyJ+jFYFmfhFDflGxE05n+MCCoVVadzT5nJu7rlvrRxvjj/nz8JNZ/\nTGiA0Er14YUhk9+aMEohD1564y6uqzWb7Dg5xjYglQKBgQDSibfjA+mvZLmUBDGq\ntri0swa7cDgmdOaD96EJ7W9CRv4PjdBwgNVn5B6oxKw5GBvw1B5/hZcODORCRIhN\ndyb1jQ10Ai5FskvcwnGMOEOj54GY3fpsJJo2RV0oTVshBJG7ZdkM0b1g9lbRi8tO\n5XY5zRzl4B/0+5Zyy1CLRyAbxwKBgQD2EnQD8atatfj6MlaVVnPtNa6crQyaqKDz\nYukSyluX5s+DqLfr30+hrkypsGECzpVCUNxq2soCMTRSeHSuk4OA3lAOHPJBl9ha\n7XQ1FEvYDU1OD7b6Kv44x8n8W2Ox9dWqS2KxCg9M3CwY7QenxbLWu5Il1S9nYErg\nMWSNbjNeTQKBgCaXgfKF7BbvYqkEH8qIFdFho5FGH7TE5uA3yvgT4roGY1mciCGn\nK/cQNKKA8oTAq5Z4e2KqrSaxLEINZ+KzPZvzEA08vRifdxJvPfsS8SshK3tG7TlX\neEEMc+gITfT+bmwoXiHgbFNStFVSx6CdpQ8xTuPAMntohopiRFBTaEpPAoGBAL6r\n4dXEh4CMjNZh9xFUohNmi1zAAoo8rCqrs+ppfrufj6B3NbzBltSzWJgMIb+pD6MJ\nQSJTUkCMm/xjdhZoG3fZy7KD33vQC0e5w1f12Ccbd5FLP/9tHPwmY2716bRVxzBj\npZ+FKgHmgQz3bf0khcU6Jq7GGCtERACghUfJ4mfpAoGALHmhcAoXxAmKcR0xruEp\nrcExwpvLBlsS+AbhuMnHfT6ZgWqvvpnD4FwKEvJpSiAihAl0zEmuSlZUFsqF1+ND\n17QU9aF7q+HntasBiqpceydKO1Bw4mL0FcymkSli2CHqJ2aeT6g6wT3EIneLLkiN\nYKRW2SrVfQX/OpXoAL2LYA8=\n-----END PRIVATE KEY-----\n",
+            "public_key_fingerprint_md5": "eb:5b:44:54:57:52:cd:6b:5f:c1:50:48:70:8c:dd:2f",
+            "public_key_fingerprint_sha256": "SHA256:F1a5hp7TmJcKAEzKyKG6NS2ZddNKCrAGvZNRJfVQS88",
+            "public_key_openssh": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDKX4PMuWltHKy6ltTFhnBU5khyoWw6O7fNk02w8ldHliZRQSmQBaNQZt7yJAJrNDsWuOy+mO0BrFYQDyjSasj6snAnrPVdC6+f/x9varPQ4QRpEvTTv89KDveVLNcBk0KNA1SRjW8G9ib6m5BX5hczLM4B/WmoLewKPp5rL7sb08ay0ESX8kzwr963IjGsKBg4CTXmD933vmxN+gX/dJOE7IDzsurcDU7+adKST5gh4UXOm/giP22cl+ZcDOzdnlTpGjw2DoW2Q2AX4v3t1i3DUu5dyvN8JUqqac7EQJNcPYTauayDNu4JWBp7gD3nG27tOS2tk3dG/DupXfI5gGzb\n",
+            "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyl+DzLlpbRysupbUxYZw\nVOZIcqFsOju3zZNNsPJXR5YmUUEpkAWjUGbe8iQCazQ7FrjsvpjtAaxWEA8o0mrI\n+rJwJ6z1XQuvn/8fb2qz0OEEaRL007/PSg73lSzXAZNCjQNUkY1vBvYm+puQV+YX\nMyzOAf1pqC3sCj6eay+7G9PGstBEl/JM8K/etyIxrCgYOAk15g/d975sTfoF/3ST\nhOyA87Lq3A1O/mnSkk+YIeFFzpv4Ij9tnJfmXAzs3Z5U6Ro8Ng6FtkNgF+L97dYt\nw1LuXcrzfCVKqmnOxECTXD2E2rmsgzbuCVgae4A95xtu7TktrZN3Rvw7qV3yOYBs\n2wIDAQAB\n-----END PUBLIC KEY-----\n",
+            "rsa_bits": 2048
+          },
+          "sensitive_attributes": [
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key_pem"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key_openssh"
+              }
+            ],
+            [
+              {
+                "type": "get_attr",
+                "value": "private_key_pem_pkcs8"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "check_results": [
+    {
+      "object_kind": "var",
+      "config_addr": "var.shape",
+      "status": "pass",
+      "objects": [
+        {
+          "object_addr": "var.shape",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "object_kind": "var",
+      "config_addr": "var.public_subnet_cidr",
+      "status": "pass",
+      "objects": [
+        {
+          "object_addr": "var.public_subnet_cidr",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "object_kind": "var",
+      "config_addr": "var.vcn_cidr",
+      "status": "pass",
+      "objects": [
+        {
+          "object_addr": "var.vcn_cidr",
+          "status": "pass"
+        }
+      ]
+    },
+    {
+      "object_kind": "var",
+      "config_addr": "var.private_subnet_cidr",
+      "status": "pass",
+      "objects": [
+        {
+          "object_addr": "var.private_subnet_cidr",
+          "status": "pass"
+        }
+      ]
+    }
+  ]
+}
+

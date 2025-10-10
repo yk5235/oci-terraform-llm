@@ -1,0 +1,14 @@
+# OCI Provider Configuration
+tenancy_ocid         = "ocid1.tenancy.oc1..aaaaaaaa..."  # Your tenancy OCID
+user_ocid            = "ocid1.user.oc1..aaaaaaaa..."     # Your user OCID
+fingerprint          = "xx:xx:xx:xx:xx:xx:xx:xx"         # Your API key fingerprint
+private_key_path     = "/path/to/your/oci_api_key.pem"   # Path to your private key
+region               = "ap-singapore-1"                   # Your region
+compartment_ocid     = "ocid1.compartment.oc1..aaaaaaaa..." # Your compartment OCID
+
+# Hugging Face Configuration
+hf_token             = "hf_xxxxxxxxxxxxxxxxxxxxx"         # Your Hugging Face token (keep this secret!)
+
+# Model Configuration
+# Uncomment and modify to use a different model
+# model_id           = "meta-llama/Llama-3.2-3B-Instruct"
