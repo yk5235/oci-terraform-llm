@@ -137,3 +137,42 @@ variable "model_id" {
   description = "The Hugging Face model ID to download (e.g., 'meta-llama/Llama-3.2-3B-Instruct')."
   default     = "meta-llama/Llama-3.2-3B-Instruct"
 }
+
+# GPU Configuration Variables
+variable "use_gpu" {
+  type        = bool
+  description = "Whether to use GPU instances (true) or CPU instances (false)."
+  default     = false
+}
+
+variable "gpu_shape" {
+  type        = string
+  description = "GPU instance shape. Common options: VM.GPU.A10.1, VM.GPU.A10.2, VM.GPU3.1"
+  default     = "VM.GPU.A10.1"
+  validation {
+    condition     = can(regex("^(VM\\.GPU|BM\\.GPU)", var.gpu_shape))
+    error_message = "GPU shape must be a valid OCI GPU shape (VM.GPU* or BM.GPU*)."
+  }
+}
+
+variable "n_gpu_layers" {
+  type        = number
+  description = "Number of layers to offload to GPU. -1 means offload all layers to GPU. 0 means CPU-only (useful for testing). Higher values = more GPU usage."
+  default     = -1
+  validation {
+    condition     = var.n_gpu_layers >= -1
+    error_message = "n_gpu_layers must be -1 (all layers) or a positive number."
+  }
+}
+
+variable "cuda_version" {
+  type        = string
+  description = "CUDA version to install for GPU instances."
+  default     = "12.4"
+}
+
+variable "nvidia_driver_version" {
+  type        = string
+  description = "NVIDIA driver version to install for GPU instances."
+  default     = "550"
+}
