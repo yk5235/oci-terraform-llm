@@ -1,69 +1,69 @@
 # VCN
-resource "oci_core_virtual_network" "YKDemoVCN" {
+resource "oci_core_virtual_network" "LLMDemoVCN" {
   cidr_block     = var.vcn_cidr
-  dns_label      = "YKDemoVCN"
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  display_name   = "YKDemoVCN"
+  dns_label      = "llmdemovcn"
+  compartment_id = var.compartment_ocid
+  display_name   = "LLMDemoVCN"
 }
 
 # Internet Gateway
-resource "oci_core_internet_gateway" "YKDemoIGW" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  display_name   = "YKDemoIGW"
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
+resource "oci_core_internet_gateway" "LLMDemoIGW" {
+  compartment_id = var.compartment_ocid
+  display_name   = "LLMDemoIGW"
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
 }
 
 # Service Gateway
-resource "oci_core_service_gateway" "YKDemoSGW" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
-  display_name   = "YKDemoSGW"
+resource "oci_core_service_gateway" "LLMDemoSGW" {
+  compartment_id = var.compartment_ocid
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
+  display_name   = "LLMDemoSGW"
   services {
     service_id = data.oci_core_services.all_oci_services.services[0].id
   }
 }
 
 # NAT Gateway
-resource "oci_core_nat_gateway" "YKDemoNAT" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
-  display_name   = "YKDemoNAT"
+resource "oci_core_nat_gateway" "LLMDemoNAT" {
+  compartment_id = var.compartment_ocid
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
+  display_name   = "LLMDemoNAT"
 }
 
 # Route Table for the Public Subnet
-resource "oci_core_route_table" "YKDemoPublicRT" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
-  display_name   = "YKDemoPublicRT"
+resource "oci_core_route_table" "LLMDemoPublicRT" {
+  compartment_id = var.compartment_ocid
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
+  display_name   = "LLMDemoPublicRT"
   route_rules {
     destination       = "0.0.0.0/0"
     destination_type  = "CIDR_BLOCK"
-    network_entity_id = oci_core_internet_gateway.YKDemoIGW.id
+    network_entity_id = oci_core_internet_gateway.LLMDemoIGW.id
   }
 }
 
 # Route Table for the Private Subnet
-resource "oci_core_route_table" "YKDemoPrivateRT" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
-  display_name   = "YKDemoPrivateRT"
+resource "oci_core_route_table" "LLMDemoPrivateRT" {
+  compartment_id = var.compartment_ocid
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
+  display_name   = "LLMDemoPrivateRT"
   route_rules {
     destination       = "0.0.0.0/0"
     destination_type  = "CIDR_BLOCK"
-    network_entity_id = oci_core_nat_gateway.YKDemoNAT.id
+    network_entity_id = oci_core_nat_gateway.LLMDemoNAT.id
   }
   route_rules {
     destination       = data.oci_core_services.all_oci_services.services[0].cidr_block
     destination_type  = "SERVICE_CIDR_BLOCK"
-    network_entity_id = oci_core_service_gateway.YKDemoSGW.id
+    network_entity_id = oci_core_service_gateway.LLMDemoSGW.id
   }
 }
 
 # Public Subnet Security List
-resource "oci_core_security_list" "YKDemoPublicSL" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
-  display_name   = "YKDemoPublicSL"
+resource "oci_core_security_list" "LLMDemoPublicSL" {
+  compartment_id = var.compartment_ocid
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
+  display_name   = "LLMDemoPublicSL"
   ingress_security_rules {
     protocol    = "6" # TCP
     source      = "0.0.0.0/0"
@@ -97,10 +97,10 @@ resource "oci_core_security_list" "YKDemoPublicSL" {
 }
 
 # Private Subnet Security List
-resource "oci_core_security_list" "YKDemoPrivateSL" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id         = oci_core_virtual_network.YKDemoVCN.id
-  display_name   = "YKDemoPrivateSL"
+resource "oci_core_security_list" "LLMDemoPrivateSL" {
+  compartment_id = var.compartment_ocid
+  vcn_id         = oci_core_virtual_network.LLMDemoVCN.id
+  display_name   = "LLMDemoPrivateSL"
   ingress_security_rules {
     protocol    = "6" # TCP
     source      = var.public_subnet_cidr
@@ -126,26 +126,25 @@ resource "oci_core_security_list" "YKDemoPrivateSL" {
 }
 
 # Public Subnet
-resource "oci_core_subnet" "YKDemoPublicSubnet" {
+resource "oci_core_subnet" "LLMDemoPublicSubnet" {
   cidr_block                 = var.public_subnet_cidr
-  display_name               = "YKDemoPublicSubnet"
+  display_name               = "LLMDemoPublicSubnet"
   dns_label                  = "public"
-  compartment_id             = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id                     = oci_core_virtual_network.YKDemoVCN.id
-  route_table_id             = oci_core_route_table.YKDemoPublicRT.id
-  security_list_ids          = [oci_core_security_list.YKDemoPublicSL.id]
+  compartment_id             = var.compartment_ocid
+  vcn_id                     = oci_core_virtual_network.LLMDemoVCN.id
+  route_table_id             = oci_core_route_table.LLMDemoPublicRT.id
+  security_list_ids          = [oci_core_security_list.LLMDemoPublicSL.id]
   prohibit_public_ip_on_vnic = false
 }
 
 # Private Subnet
-resource "oci_core_subnet" "YKDemoPrivateSubnet" {
+resource "oci_core_subnet" "LLMDemoPrivateSubnet" {
   cidr_block                 = var.private_subnet_cidr
-  display_name               = "YKDemoPrivateSubnet"
+  display_name               = "LLMDemoPrivateSubnet"
   dns_label                  = "private"
-  compartment_id             = oci_identity_compartment.YKDemoCompartment.id
-  vcn_id                     = oci_core_virtual_network.YKDemoVCN.id
-  route_table_id             = oci_core_route_table.YKDemoPrivateRT.id
-  security_list_ids          = [oci_core_security_list.YKDemoPrivateSL.id]
+  compartment_id             = var.compartment_ocid
+  vcn_id                     = oci_core_virtual_network.LLMDemoVCN.id
+  route_table_id             = oci_core_route_table.LLMDemoPrivateRT.id
+  security_list_ids          = [oci_core_security_list.LLMDemoPrivateSL.id]
   prohibit_public_ip_on_vnic = true
 }
-

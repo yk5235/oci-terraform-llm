@@ -4,7 +4,7 @@ user_ocid            = "ocid1.user.oc1..aaaaaaaa..."     # Your user OCID
 fingerprint          = "xx:xx:xx:xx:xx:xx:xx:xx"         # Your API key fingerprint
 private_key_path     = "/path/to/your/oci_api_key.pem"   # Path to your private key
 region               = "ap-singapore-1"                   # Your region
-compartment_ocid     = "ocid1.compartment.oc1..aaaaaaaa..." # Your compartment OCID
+compartment_ocid     = "ocid1.compartment.oc1..aaaaaaaa..." # Your pre-created compartment OCID
 
 # Hugging Face Configuration
 hf_token             = "hf_xxxxxxxxxxxxxxxxxxxxx"         # Your Hugging Face token (keep this secret!)
@@ -15,5 +15,19 @@ hf_token             = "hf_xxxxxxxxxxxxxxxxxxxxx"         # Your Hugging Face to
 
 # GPU Configuration (set use_gpu = true to enable)
 use_gpu          = false
+
+
+# Optional variables to override default values for CPU deployment
+# Uncomment and modify these if you want to customize CPU instance configuration
+# shape                    = "VM.Standard.A1.Flex"
+# flex_shape_ocpus         = "1"
+# flex_shape_memory        = "16"
+# instance_pool_size       = "3"
+
+
+# Uncomment and modify these if you want to customize GPU instance configuration
 # gpu_shape      = "VM.GPU.A10.1"  # Uncomment for GPU
 # n_gpu_layers   = -1              # -1 means offload all layers to GPU
+# instance_pool_size       = "1"
+
+# block_volume_size_in_gbs = "100"

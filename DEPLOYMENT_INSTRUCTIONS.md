@@ -26,7 +26,7 @@ This Terraform project deploys a scalable LLM (Large Language Model) infrastruct
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd YK-Test
+cd llm-deployment
 
 # Copy the example configuration
 cp terraform.tfvars.example terraform.tfvars
@@ -108,21 +108,17 @@ use_gpu              = true
 gpu_shape            = "VM.GPU.A10.1"        # 1x NVIDIA A10 (24GB VRAM)
 n_gpu_layers         = -1                     # -1 = offload all layers to GPU
 instance_pool_size   = 1                      # Start with 1 (GPU instances are expensive!)
-
-# Optional: customize CUDA/driver versions
-# cuda_version       = "12.4"                 # Default
-# nvidia_driver_version = "550"               # Default
 ```
 
-### Available GPU Shapes
+### Check GPU Quota
 
-| Shape | GPUs | VRAM | Use Case | Cost/Hour* |
-|-------|------|------|----------|-----------|
-| VM.GPU.A10.1 | 1x NVIDIA A10 | 24GB | Recommended | ~$1.28 |
-| VM.GPU.A10.2 | 2x NVIDIA A10 | 48GB | Large models | ~$2.56 |
-| VM.GPU3.1 | 1x NVIDIA V100 | 16GB | Older/cheaper | ~$0.90 |
-
-*Approximate costs - check OCI pricing
+```bash
+# Check current GPU limits
+oci limits value list \
+  --compartment-id <your-compartment-ocid> \
+  --service-name compute \
+  --query "data[?contains(name, 'gpu')]"
+```
 
 ### Deploy
 
@@ -130,15 +126,14 @@ instance_pool_size   = 1                      # Start with 1 (GPU instances are 
 # Review the plan
 terraform plan
 
-# Deploy GPU infrastructure
+# Deploy infrastructure  
 terraform apply
 ```
 
 ### Expected Deployment Time
 - Infrastructure: 5-10 minutes
-- NVIDIA driver + CUDA installation: 10-15 minutes
-- llama-cpp-python compilation with CUDA: 15-25 minutes
-- Model download: 10-20 minutes
+- NVIDIA driver + CUDA installation: 10-20 minutes
+- Model download: 15-25 minutes
 - **Total: ~45-60 minutes**
 
 ---
@@ -148,25 +143,21 @@ terraform apply
 ### 1. Get Load Balancer IP
 
 ```bash
-# Get the public IP
 terraform output load_balancer_public_ip
 ```
 
-### 2. Test the API
+### 2. Test API Endpoint
 
 ```bash
-# Set the IP
-LB_IP=$(terraform output -raw load_balancer_public_ip)
-
 # Check available models
-curl http://$LB_IP/v1/models
+curl http://<LOAD_BALANCER_IP>/v1/models
 
 # Test chat completion
-curl http://$LB_IP/v1/chat/completions \
+curl http://<LOAD_BALANCER_IP>/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
     "messages": [
-      {"role": "user", "content": "Hello! Tell me a joke."}
+      {"role": "user", "content": "Tell me a joke."}
     ],
     "max_tokens": 100,
     "temperature": 0.7
@@ -203,7 +194,7 @@ curl http://$LB_IP/v1/chat/completions \
 ```bash
 # Via OCI CLI
 oci compute instance list \
-  --compartment-id $(terraform output -raw compartment_ocid) \
+  --compartment-id <your-compartment-ocid> \
   --lifecycle-state RUNNING
 
 # Or via OCI Console:
@@ -212,9 +203,11 @@ oci compute instance list \
 
 ### Access Instance Logs
 
-#### Option 1: Via SSH (if bastion configured)
+#### Via OCI Bastion Service
 ```bash
-ssh opc@<instance-ip>
+# Create a bastion session via OCI Console
+# Then SSH to instance:
+ssh -i my_oci_key.pem -o ProxyCommand="..." opc@<instance-ip>
 
 # View startup script logs
 sudo tail -f /var/log/startup-script.log
@@ -226,7 +219,7 @@ sudo tail -f /var/log/llm_server.log
 sudo systemctl status llm-server.service
 ```
 
-#### Option 2: Via OCI Console
+#### Via OCI Console
 - Go to: Compute → Instances → [Instance Name] → More Actions → Get Instance Console Connection
 
 ### Common Issues
@@ -235,7 +228,7 @@ sudo systemctl status llm-server.service
 ```bash
 # Check load balancer health
 oci lb backend-health list \
-  --backend-set-name YKDemoBackendSet \
+  --backend-set-name LLMDemoBackendSet \
   --load-balancer-id <lb-ocid>
 
 # Solution: Wait 20-30 minutes for startup script to complete

@@ -1,12 +1,12 @@
 # This resource acts as a "blueprint" or template for the instances.
-resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
-  compartment_id = oci_identity_compartment.YKDemoCompartment.id
-  display_name   = var.use_gpu ? "YKDemoGPUInstanceConfig" : "YKDemoInstanceConfig"
+resource "oci_core_instance_configuration" "LLMDemoInstanceConfig" {
+  compartment_id = var.compartment_ocid
+  display_name   = var.use_gpu ? "LLMDemoGPUInstanceConfig" : "LLMDemoInstanceConfig"
 
   instance_details {
     instance_type = "compute"
     launch_details {
-      compartment_id = oci_identity_compartment.YKDemoCompartment.id
+      compartment_id = var.compartment_ocid
       
       # Conditional shape selection: GPU or CPU
       shape = var.use_gpu ? var.gpu_shape : var.shape
@@ -22,7 +22,7 @@ resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
       }
 
       create_vnic_details {
-        subnet_id        = oci_core_subnet.YKDemoPrivateSubnet.id
+        subnet_id        = oci_core_subnet.LLMDemoPrivateSubnet.id
         assign_public_ip = false # Instances are in a private subnet
       }
 
@@ -77,21 +77,21 @@ resource "oci_core_instance_configuration" "YKDemoInstanceConfig" {
 }
 
 # This resource creates a pool of instances from the blueprint.
-resource "oci_core_instance_pool" "YKDemoInstancePool" {
-  compartment_id            = oci_identity_compartment.YKDemoCompartment.id
-  instance_configuration_id = oci_core_instance_configuration.YKDemoInstanceConfig.id
+resource "oci_core_instance_pool" "LLMDemoInstancePool" {
+  compartment_id            = var.compartment_ocid
+  instance_configuration_id = oci_core_instance_configuration.LLMDemoInstanceConfig.id
   size                      = var.instance_pool_size
-  display_name              = var.use_gpu ? "YKDemoGPUInstancePool" : "YKDemoInstancePool"
+  display_name              = var.use_gpu ? "LLMDemoGPUInstancePool" : "LLMDemoInstancePool"
 
   placement_configurations {
     availability_domain = data.oci_identity_availability_domains.ADs.availability_domains[0].name
-    primary_subnet_id   = oci_core_subnet.YKDemoPrivateSubnet.id
+    primary_subnet_id   = oci_core_subnet.LLMDemoPrivateSubnet.id
     fault_domains       = [data.oci_identity_fault_domains.FDs.fault_domains[0].name, data.oci_identity_fault_domains.FDs.fault_domains[1].name]
   }
 
   load_balancers {
-    backend_set_name = oci_load_balancer_backend_set.YKDemoBackendSet.name
-    load_balancer_id = oci_load_balancer_load_balancer.YKDemoLB.id
+    backend_set_name = oci_load_balancer_backend_set.LLMDemoBackendSet.name
+    load_balancer_id = oci_load_balancer_load_balancer.LLMDemoLB.id
     port             = 8000
     vnic_selection   = "PrimaryVnic"
   }

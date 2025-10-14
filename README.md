@@ -79,60 +79,45 @@ use_gpu = false
 terraform init
 terraform apply
 
-# 4. Test the API
-LB_IP=$(terraform output -raw load_balancer_public_ip)
-curl http://$LB_IP/v1/models
+# 4. Get load balancer IP
+terraform output load_balancer_public_ip
+
+# 5. Test API (wait 25-30 mins for deployment)
+curl http://<LOAD_BALANCER_IP>/v1/models
 ```
 
-**⏱️ Wait 25-30 minutes** for complete setup (CPU) or **45-60 minutes** (GPU)
+**See [QUICK_START.md](QUICK_START.md) for detailed instructions.**
 
 ---
 
-## 💻 CPU vs 🎮 GPU
+## 🎯 Deployment Options
 
-| Feature | CPU | GPU |
-|---------|-----|-----|
-| **Deployment** | `use_gpu = false` | `use_gpu = true` |
-| **Shape** | VM.Standard.E4.Flex | VM.GPU.A10.1 |
-| **Setup Time** | 25-30 mins | 45-60 mins |
-| **Tokens/sec** | ~5-10 | ~80-150 |
-| **Cost/hour** | ~$0.03 | ~$1.28 |
-| **Best For** | Development, testing | Production, high traffic |
+### CPU Deployment (Default, Recommended for Testing)
+- **Cost**: ~$0.06/hour (2 instances)
+- **Performance**: ~5-10 tokens/sec per instance
+- **Best for**: Development, testing, low-traffic applications
 
-### CPU Deployment (Default)
-```hcl
-# terraform.tfvars
-use_gpu = false
-shape = "VM.Standard.E4.Flex"
-instance_pool_size = 2
-```
-
-### GPU Deployment
-```hcl
-# terraform.tfvars
-use_gpu = true
-gpu_shape = "VM.GPU.A10.1"
-n_gpu_layers = -1
-instance_pool_size = 1
-```
+### GPU Deployment (For Production)
+- **Cost**: ~$1.28/hour (1 GPU instance)
+- **Performance**: ~80-150 tokens/sec
+- **Best for**: Production, high-traffic, low-latency requirements
 
 ---
 
-## 🧪 Testing
+## 📊 Example Usage
 
+### Check Available Models
 ```bash
-# Get load balancer IP
-LB_IP=$(terraform output -raw load_balancer_public_ip)
+curl http://<LOAD_BALANCER_IP>/v1/models
+```
 
-# List available models
-curl http://$LB_IP/v1/models
-
-# Chat completion
-curl http://$LB_IP/v1/chat/completions \
+### Chat Completion
+```bash
+curl http://<LOAD_BALANCER_IP>/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
     "messages": [
-      {"role": "user", "content": "Hello! Tell me a joke."}
+      {"role": "user", "content": "Tell me a joke."}
     ],
     "max_tokens": 100
   }'
@@ -143,7 +128,7 @@ curl http://$LB_IP/v1/chat/completions \
 ## 📁 Project Structure
 
 ```
-YK-Test/
+llm-deployment/
 ├── README.md                       # This file
 ├── DEPLOYMENT_INSTRUCTIONS.md      # Full deployment guide
 ├── QUICK_START.md                  # Quick reference
@@ -230,7 +215,7 @@ nvidia-smi --query-gpu=utilization.gpu,memory.used,memory.total --format=csv
 
 ```bash
 oci lb backend-health list \
-  --backend-set-name YKDemoBackendSet \
+  --backend-set-name LLMDemoBackendSet \
   --load-balancer-id <lb-ocid>
 ```
 
@@ -272,7 +257,7 @@ oci lb backend-health list \
 oci compute instance list --compartment-id <compartment-ocid>
 
 # Check backend health
-oci lb backend-health list --backend-set-name YKDemoBackendSet --load-balancer-id <lb-ocid>
+oci lb backend-health list --backend-set-name LLMDemoBackendSet --load-balancer-id <lb-ocid>
 
 # SSH and check service
 sudo systemctl status llm-server.service
